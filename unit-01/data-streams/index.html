@@ -869,6 +869,8 @@
       
         
       
+        
+      
     
     
     
@@ -958,6 +960,34 @@
                 
   
   
+  
+  
+    <li class="md-nav__item">
+      <a href="../diagram-atlas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visual diagram atlas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
     
   
   
@@ -990,10 +1020,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1_3" checked>
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1_4" checked>
         
           
-          <label class="md-nav__link" for="__nav_3_1_3" id="__nav_3_1_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_1_4" id="__nav_3_1_4_label" tabindex="0">
             
   
   
@@ -1011,8 +1041,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_1_3_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_3_1_3">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_1_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3_1_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1377,6 +1407,8 @@
       
         
       
+        
+      
     
     
     
@@ -1699,6 +1731,34 @@
           </ul>
         </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../unit-02/sound-lab/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sound lab (simulations)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -6323,13 +6383,11 @@
 <h1 id="data-streams-and-transmission-modes">Data Streams and Transmission Modes<a class="headerlink" href="#data-streams-and-transmission-modes" title="Permanent link">&para;</a></h1>
 <p class="page-meta"><span>Unit 1</span><span>Notes</span><span>2 min read</span></p>
 <div class="track-slot" data-unit="1" data-page="data-streams"></div>
-<figure class="unit-diagram" style="margin:1.5rem 0;padding:1rem;border:1px solid #dbe4f0;border-radius:14px;background:#fff"><img src="../../assets/diagrams/unit-01/10-serial-data-stream.svg" alt="Serial data transmission: one bit at a time." loading="lazy" style="display:block;width:100%;height:auto"><figcaption style="font-size:.9rem;color:#526079;padding-top:.6rem">Serial data transmission: one bit at a time.</figcaption></figure>
-<figure class="unit-diagram" style="margin:1.5rem 0;padding:1rem;border:1px solid #dbe4f0;border-radius:14px;background:#fff"><img src="../../assets/diagrams/unit-01/11-transmission-modes.svg" alt="Asynchronous, synchronous and isochronous transmission." loading="lazy" style="display:block;width:100%;height:auto"><figcaption style="font-size:.9rem;color:#526079;padding-top:.6rem">Asynchronous, synchronous and isochronous transmission.</figcaption></figure>
-<figure class="unit-diagram" style="margin:1.5rem 0;padding:1rem;border:1px solid #dbe4f0;border-radius:14px;background:#fff"><img src="../../assets/diagrams/unit-01/12-audio-video-streams.svg" alt="Audio and video as timed data streams." loading="lazy" style="display:block;width:100%;height:auto"><figcaption style="font-size:.9rem;color:#526079;padding-top:.6rem">Audio and video as timed data streams.</figcaption></figure>
 
 <p>This page covers syllabus item 1.3, <strong>data stream characteristics for traditional and continuous media</strong>.</p>
 <h2 id="serial-transmission">Serial transmission<a class="headerlink" href="#serial-transmission" title="Permanent link">&para;</a></h2>
 <p>Multimedia communication is <strong>generally transmitted serially: one bit at a time</strong>. The three modes below differ in <em>how the receiver stays in step with the sender</em>.</p>
+<p><img alt="Serial data transmission, one bit at a time" class="unit-diagram" src="../../assets/diagrams/unit-01/10-serial-data-stream.svg" /></p>
 <h2 id="asynchronous-transmission">Asynchronous transmission<a class="headerlink" href="#asynchronous-transmission" title="Permanent link">&para;</a></h2>
 <ul>
 <li><strong>Synchronization at the byte level.</strong></li>
@@ -6394,6 +6452,9 @@
 </tr>
 </tbody>
 </table>
+<p><img alt="Asynchronous, synchronous and isochronous transmission modes" class="unit-diagram" src="../../assets/diagrams/unit-01/11-transmission-modes.svg" /></p>
+<p>The fixed, steady timing of isochronous transfer is why it is best suited to continuous multimedia streams.</p>
+<p><img alt="Audio and video as timed streams" class="unit-diagram" src="../../assets/diagrams/unit-01/12-audio-video-streams.svg" /></p>
 <h2 id="why-multimedia-needs-a-steady-rate">Why multimedia needs a steady rate<a class="headerlink" href="#why-multimedia-needs-a-steady-rate" title="Permanent link">&para;</a></h2>
 <p>Continuous media only make sense if they arrive <strong>on time and in order</strong>: a late audio sample is a click, a late video frame is a stutter. That is why it is called isochronous transfer "best for multimedia", and why the challenges of <strong>latency, delay and synchronization</strong> keep returning (see <a href="../multimedia-system/#challenges-of-multimedia-computing">The Multimedia System</a>).</p>
 <div class="admonition exam">
@@ -6513,6 +6574,8 @@
       <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
       
         <script src="../../javascripts/sims.js"></script>
+      
+        <script src="../../javascripts/sims-audio.js"></script>
       
         <script src="../../javascripts/mathjax.js"></script>
       

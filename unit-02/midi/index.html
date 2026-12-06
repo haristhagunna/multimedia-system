@@ -867,6 +867,8 @@
       
         
       
+        
+      
     
     
     
@@ -958,6 +960,34 @@
   
   
   
+    <li class="md-nav__item">
+      <a href="../../unit-01/diagram-atlas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visual diagram atlas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
     
     
       
@@ -986,10 +1016,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1_3" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1_4" >
         
           
-          <label class="md-nav__link" for="__nav_3_1_3" id="__nav_3_1_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_1_4" id="__nav_3_1_4_label" tabindex="0">
             
   
   
@@ -1007,8 +1037,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_1_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_1_3">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_1_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_1_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1243,6 +1273,8 @@
       
         
           
+        
+      
         
       
         
@@ -1568,6 +1600,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="MIDI devices, channels and instruments">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#try-it-a-midi-keyboard-that-shows-its-messages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Try it: A MIDI keyboard that shows its messages
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -1598,6 +1647,17 @@
     <span class="md-ellipsis">
       
         SMPTE timing code
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#try-it-smpte-timecode-and-midi-clock" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Try it: SMPTE timecode and MIDI clock
       
     </span>
   </a>
@@ -1738,6 +1798,34 @@
           </ul>
         </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sound-lab/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sound lab (simulations)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -6307,6 +6395,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="MIDI devices, channels and instruments">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#try-it-a-midi-keyboard-that-shows-its-messages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Try it: A MIDI keyboard that shows its messages
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -6337,6 +6442,17 @@
     <span class="md-ellipsis">
       
         SMPTE timing code
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#try-it-smpte-timecode-and-midi-clock" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Try it: SMPTE timecode and MIDI clock
       
     </span>
   </a>
@@ -6399,7 +6515,7 @@
 
 
 <h1 id="midi"><abbr title="Musical Instrument Digital Interface">MIDI</abbr><a class="headerlink" href="#midi" title="Permanent link">&para;</a></h1>
-<p class="page-meta"><span>Unit 2</span><span>Notes</span><span>4 min read</span></p>
+<p class="page-meta"><span>Unit 2</span><span>Notes</span><span>5 min read</span></p>
 <div class="track-slot" data-unit="2" data-page="midi"></div>
 
 <h2 id="why-midi-exists">Why <abbr title="Musical Instrument Digital Interface">MIDI</abbr> exists<a class="headerlink" href="#why-midi-exists" title="Permanent link">&para;</a></h2>
@@ -6467,6 +6583,22 @@
 </tr>
 </tbody>
 </table>
+<h3 id="try-it-a-midi-keyboard-that-shows-its-messages">Try it: A <abbr title="Musical Instrument Digital Interface">MIDI</abbr> keyboard that shows its messages<a class="headerlink" href="#try-it-a-midi-keyboard-that-shows-its-messages" title="Permanent link">&para;</a></h3>
+<div class="sim" data-asim="piano" data-title="A MIDI keyboard that shows its messages"></div>
+
+<div class="admonition tip">
+<p class="admonition-title">What to do</p>
+<ol>
+<li>Play a few notes. Each press sends <strong>Note On</strong> <code>9n kk vv</code>; each release sends <strong>Note Off</strong> <code>8n kk vv</code> (n = channel − 1).</li>
+<li>Change the <strong>instrument</strong>: a <strong>Program Change</strong> <code>Cn pp</code> is sent. The notes stay the same, only the voice changes.</li>
+<li>Change the <strong>channel</strong> to 5 and play: the first hex digit stays 9, the second becomes 4.</li>
+<li>Play the demo phrase and compare the <abbr title="Musical Instrument Digital Interface">MIDI</abbr> bytes with the WAV bytes for the same seconds.</li>
+</ol>
+</div>
+<details class="question">
+<summary>Think: Decode the <abbr title="Musical Instrument Digital Interface">MIDI</abbr> message <code>92 3C 64</code>.</summary>
+<p><code>9</code> = Note On, <code>2</code> = channel <strong>3</strong>; <code>3C</code> = 60 = middle <strong>C4</strong>; <code>64</code> = velocity <strong>100</strong>.</p>
+</details>
 <h2 id="midi-and-smpte-timing"><abbr title="Musical Instrument Digital Interface">MIDI</abbr> and <abbr title="Society of Motion Picture and Television Engineers">SMPTE</abbr> timing<a class="headerlink" href="#midi-and-smpte-timing" title="Permanent link">&para;</a></h2>
 <h3 id="midi-clock"><abbr title="Musical Instrument Digital Interface">MIDI</abbr> clock<a class="headerlink" href="#midi-clock" title="Permanent link">&para;</a></h3>
 <ul>
@@ -6512,6 +6644,22 @@
 </tr>
 </tbody>
 </table>
+<h3 id="try-it-smpte-timecode-and-midi-clock">Try it: <abbr title="Society of Motion Picture and Television Engineers">SMPTE</abbr> timecode and <abbr title="Musical Instrument Digital Interface">MIDI</abbr> clock<a class="headerlink" href="#try-it-smpte-timecode-and-midi-clock" title="Permanent link">&para;</a></h3>
+<div class="sim" data-asim="smpte" data-title="SMPTE timecode and MIDI clock"></div>
+
+<div class="admonition tip">
+<p class="admonition-title">What to do</p>
+<ol>
+<li>Press <strong>Start</strong> at 25 fps. Watch the frame number FF count 00–24 before the seconds change.</li>
+<li>Change the <strong>tempo</strong>: the <abbr title="Musical Instrument Digital Interface">MIDI</abbr> clock ticks speed up or slow down, but the <abbr title="Society of Motion Picture and Television Engineers">SMPTE</abbr> time does not change.</li>
+<li>Choose <strong>29.97 non-drop</strong> and press <strong>Jump to 1 hour</strong>: the timecode is 3.6 s behind the wall clock. Now choose <strong>drop-frame</strong>.</li>
+<li>Use the converter: what is the timecode of 754.5 s at 25 fps?</li>
+</ol>
+</div>
+<details class="question">
+<summary>Think: At 120 BPM, how many <abbr title="Musical Instrument Digital Interface">MIDI</abbr> clock messages are sent per second?</summary>
+<p>24 clocks per quarter note × 120 beats per minute ÷ 60 = <strong>48 clock messages per second</strong>.</p>
+</details>
 <h2 id="midi-versus-smpte"><abbr title="Musical Instrument Digital Interface">MIDI</abbr> versus <abbr title="Society of Motion Picture and Television Engineers">SMPTE</abbr><a class="headerlink" href="#midi-versus-smpte" title="Permanent link">&para;</a></h2>
 <p>This is a classic assignment question, so expect it in the exam.</p>
 <table>
@@ -6691,6 +6839,8 @@
       <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
       
         <script src="../../javascripts/sims.js"></script>
+      
+        <script src="../../javascripts/sims-audio.js"></script>
       
         <script src="../../javascripts/mathjax.js"></script>
       
