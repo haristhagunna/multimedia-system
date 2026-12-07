@@ -1698,6 +1698,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#key-terms-explained-in-detail" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key terms explained in detail
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#checkpoint" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -6387,6 +6398,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#key-terms-explained-in-detail" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key terms explained in detail
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#checkpoint" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -6415,7 +6437,7 @@
 
 
 <h1 id="speech-analysis">Speech Analysis<a class="headerlink" href="#speech-analysis" title="Permanent link">&para;</a></h1>
-<p class="page-meta"><span>Unit 2</span><span>Notes</span><span>3 min read</span></p>
+<p class="page-meta"><span>Unit 2</span><span>Notes</span><span>6 min read</span></p>
 <div class="track-slot" data-unit="2" data-page="speech-analysis"></div>
 
 <p><strong>Speech analysis</strong> (speech input) asks three questions about a spoken signal. It is often drawn as a tree: <em>Speech analysis</em> splits into <strong>Who?</strong> (<em>verification</em> and <em>identification</em>), <strong>What?</strong> (<em>recognition</em> and <em>understanding</em>) and <strong>How?</strong>.</p>
@@ -6554,6 +6576,52 @@
 <details class="question">
 <summary>Think: Which features from this analyser help answer "who", "what" and "how"?</summary>
 <p><strong>Who</strong>: average pitch and spectrum shape (voice print). <strong>What</strong>: the sequence of formant/spectral patterns, matched to phones and words. <strong>How</strong>: the pitch contour, loudness and speed (emotion, question vs statement).</p>
+</details>
+<h2 id="key-terms-explained-in-detail">Key terms explained in detail<a class="headerlink" href="#key-terms-explained-in-detail" title="Permanent link">&para;</a></h2>
+<details class="note">
+<summary>Speaker identification versus speaker verification</summary>
+<ul>
+<li><strong>Identification</strong> answers "<strong>who</strong> is this, out of many people?" The system compares the voice with <strong>every</strong> stored voice and picks the closest (a 1-to-many search). Example: police matching a recorded phone call against a list of suspects.</li>
+<li><strong>Verification</strong> answers "<strong>is</strong> this person who they <strong>claim</strong> to be?" The system compares the voice with <strong>one</strong> stored voice and says yes or no (a 1-to-1 check). Example: a bank's phone service checking your voice before unlocking your account.</li>
+</ul>
+<p>Verification is easier and more accurate, because there is only one comparison.</p>
+</details>
+<details class="note">
+<summary>Acoustic fingerprint (voiceprint)</summary>
+<p>Just as a finger leaves a unique print, a voice has features shaped by the size of the person's vocal cords and vocal tract and by their speaking habits: average pitch, formant positions, spectrum shape and speaking speed. An <strong>acoustic fingerprint</strong> or <strong>voiceprint</strong> is a stored set of these features, recorded when the person <strong>enrols</strong> by speaking a sample sentence (the "speech probe"). Later voices are compared against it.</p>
+</details>
+<details class="note">
+<summary>Recognition versus understanding</summary>
+<p><strong>Recognition</strong> turns sound into <strong>words</strong> ("turn on the light"). <strong>Understanding</strong> works out the <strong>meaning</strong> and the intention: <em>which</em> light, and that it is a command. A system can recognise every word correctly and still misunderstand. "I saw her duck" has two meanings, and only the context tells which.</p>
+</details>
+<details class="note">
+<summary>Speaker-dependent versus speaker-independent</summary>
+<p>A <strong>speaker-dependent</strong> system is <strong>trained on one person's voice</strong> and works best for that person (older dictation software). A <strong>speaker-independent</strong> system is trained on <strong>thousands of voices</strong> and works for anyone without training (Google Assistant, Siri). Independent systems are harder to build because accents, ages and voices vary so much.</p>
+</details>
+<details class="note">
+<summary>Discrete words versus continuous speech</summary>
+<p><strong>Discrete</strong> (isolated-word) recognition needs a <strong>short pause after each word</strong>, as in an old phone menu: "Say one, two or three." <strong>Continuous</strong> recognition handles natural, flowing speech, where words run into each other with no pauses. Finding where one word ends and the next begins is one of the hardest parts of recognition.</p>
+</details>
+<details class="note">
+<summary>Vocabulary size and environment</summary>
+<p>A <strong>small vocabulary</strong> (digits, yes/no, a few commands) is easy and very accurate. A <strong>large vocabulary</strong> (tens of thousands of words, as in dictation) has many similar-sounding words to confuse. A <strong>noisy environment</strong> (traffic, a crowded bus, a fan) adds sounds that hide parts of the speech, so a system that works well in a quiet room may fail on a street in Kathmandu.</p>
+</details>
+<details class="note">
+<summary>Feature extraction (property extraction)</summary>
+<p>Raw audio has thousands of numbers per second, far too many to compare directly. <strong>Feature extraction</strong> reduces each short slice of audio (about 10–25 ms) to a <strong>few numbers</strong> that describe it well: its energy, pitch, whether it is voiced, and its spectrum shape (modern systems use features called MFCCs). This is the meaning of "<strong>extract characteristics to reduce data</strong>". See these features live in the speech analyser above.</p>
+</details>
+<details class="note">
+<summary>Pattern recognition, reference storage and training</summary>
+<p><strong>Pattern recognition</strong> compares the extracted features with <strong>stored reference patterns</strong> and <strong>decides</strong> which one matches best. The <strong>reference storage</strong> holds the patterns learned earlier, during <strong>training</strong>, when the system processed many examples of each word or sound. Modern systems use statistical models and neural networks, but the principle is the same: compare with what was learned, then decide.</p>
+</details>
+<details class="note">
+<summary>Phonetic, syntactic and semantic analysis</summary>
+<ul>
+<li><strong>Acoustic and phonetic analysis</strong> turns sounds into likely <strong>phones and words</strong>, using sound patterns and word models.</li>
+<li><strong>Syntactical analysis</strong> checks the words against <strong>grammar</strong> (syntax). "Please call me" is likely; "please me call" is not. This helps choose between similar-sounding words.</li>
+<li><strong>Semantic analysis</strong> checks the <strong>meaning</strong> (semantics). "I scream" versus "ice cream" sound the same; only meaning in context decides.</li>
+</ul>
+<p>Each stage can send feedback to the previous one to correct its guesses.</p>
 </details>
 <h2 id="checkpoint">Checkpoint<a class="headerlink" href="#checkpoint" title="Permanent link">&para;</a></h2>
 <details class="question">

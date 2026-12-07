@@ -1704,6 +1704,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#key-terms-explained-in-detail" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key terms explained in detail
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#checkpoint" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -6343,6 +6354,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#key-terms-explained-in-detail" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key terms explained in detail
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#checkpoint" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -6371,7 +6393,7 @@
 
 
 <h1 id="speech-transmission">Speech Transmission<a class="headerlink" href="#speech-transmission" title="Permanent link">&para;</a></h1>
-<p class="page-meta"><span>Unit 2</span><span>Notes</span><span>3 min read</span></p>
+<p class="page-meta"><span>Unit 2</span><span>Notes</span><span>6 min read</span></p>
 <div class="track-slot" data-unit="2" data-page="speech-transmission"></div>
 
 <p><strong>Speech transmission</strong> is the field of <strong>highly efficient encoding of speech signals</strong> so they can be sent at a <strong>low data rate</strong> while keeping <strong>noticeable quality loss to a minimum</strong>.</p>
@@ -6462,6 +6484,49 @@
 <details class="question">
 <summary>Think: Arrange <abbr title="Pulse Code Modulation">PCM</abbr>, <abbr title="Adaptive Differential PCM">ADPCM</abbr>, channel vocoder and recognition/synthesis by bit rate and state the trade-off.</summary>
 <p><abbr title="Pulse Code Modulation">PCM</abbr> (64 kbit/s) &gt; <abbr title="Adaptive Differential PCM">ADPCM</abbr> (32 kbit/s) &gt; channel vocoder (≈2.4–3 kbit/s) &gt; recognition/synthesis (≈ tens of bit/s). Lower rates need more speech-specific knowledge and lose more naturalness and speaker identity.</p>
+</details>
+<h2 id="key-terms-explained-in-detail">Key terms explained in detail<a class="headerlink" href="#key-terms-explained-in-detail" title="Permanent link">&para;</a></h2>
+<details class="note">
+<summary>Encoding and data rate</summary>
+<p><strong>Encoding</strong> means turning the speech signal into bits for sending. The <strong>data rate</strong> (bit rate) is the number of bits sent <strong>per second</strong>, in bit/s, kbit/s or Mbit/s. A lower data rate means cheaper calls, more calls on the same line, and speech that works even on a weak mobile signal in the hills.</p>
+</details>
+<details class="note">
+<summary>Signal-form (waveform) encoding</summary>
+<p><strong>Signal-form encoding</strong> tries to rebuild the <strong>exact shape of the waveform</strong> at the receiver, without knowing or caring that it is speech. It would work just as well for music or a fax tone. It is simple and accurate, but it needs a high data rate.</p>
+</details>
+<details class="note">
+<summary><abbr title="Pulse Code Modulation">PCM</abbr> in three steps, and why telephones use 64 kbit/s</summary>
+<p><strong>Pulse Code Modulation (<abbr title="Pulse Code Modulation">PCM</abbr>)</strong> is the basic signal-form method:</p>
+<ol>
+<li><strong>Sample:</strong> measure the wave 8,000 times per second. Telephone speech is limited to 300–3,400 Hz, and Nyquist needs more than 2 × 3,400 Hz.</li>
+<li><strong>Quantize:</strong> round each sample to one of 256 levels (8 bits).</li>
+<li><strong>Code:</strong> send each level as an 8-bit binary number (the "pulse code").</li>
+</ol>
+<p>8,000 samples/s × 8 bits = <strong>64,000 bit/s = 64 kbit/s</strong>, the standard digital telephone channel (ITU G.711). G.711 uses a <strong>non-uniform</strong> (μ-law or A-law) quantizer with small steps for quiet sounds, so soft speech stays clear with only 8 bits.</p>
+</details>
+<details class="note">
+<summary>Source encoding</summary>
+<p><strong>Source encoding</strong> uses knowledge about the <strong>source</strong> of the signal, here the human voice, to send <strong>less data</strong>. Speech has predictable properties: it contains pauses, it changes slowly (about every 20 ms), and it is made by a source and a filter. A source coder sends only what is needed to rebuild something that <strong>sounds</strong> the same, not an identical waveform.</p>
+</details>
+<details class="note">
+<summary>Silence suppression (voice activity detection)</summary>
+<p>In a normal conversation each person talks less than half the time; the rest is silence and listening. <strong>Silence suppression</strong> detects the pauses (<strong>voice activity detection</strong>, VAD) and <strong>sends nothing</strong> during them. The receiver fills the gap with faint <strong>comfort noise</strong>, so the line does not sound dead. This can save more than 50% of the data, and mobile networks and WhatsApp-style voice calls use it.</p>
+</details>
+<details class="note">
+<summary>Parametric system</summary>
+<p>A <strong>parametric</strong> system does not send waveform samples. It sends a few <strong>parameters</strong> (numbers) that describe the speech, such as the loudness in each frequency band, the pitch, and whether the sound is voiced. The receiver uses them to <strong>re-synthesise</strong> the speech. Because it sends descriptions instead of samples, the data rate is very low.</p>
+</details>
+<details class="note">
+<summary>Vocoder and channel vocoder</summary>
+<p>A <strong>vocoder</strong> (<strong>voice coder</strong>) is a parametric coder for speech. A <strong>channel vocoder</strong> splits the speech into many <strong>frequency bands</strong> (channels) with a bank of filters, measures how loud each band is every 10–20 ms, and sends those levels plus the pitch and a voiced/unvoiced flag. The receiver passes a buzz (for voiced sounds) or a hiss (for unvoiced sounds) through the same filters, set to the received levels. The result sounds robotic but intelligible, at only <strong>about 2–3 kbit/s</strong>, more than 20 times less than <abbr title="Pulse Code Modulation">PCM</abbr>. The robotic "vocoder voice" in some songs comes from this same technique. Listen to it in the transmission simulation above.</p>
+</details>
+<details class="note">
+<summary>Recognition/synthesis: the lowest data rate</summary>
+<p>Here the sender <strong>recognises the words</strong> and sends only the <strong>text</strong> (or phone symbols). The receiver uses <strong>speech synthesis</strong> to say them again. A sentence of 10 words is about 60 characters, only a few hundred bits, so the data rate can fall to <strong>tens of bits per second</strong>. The cost: recognition errors change the message, and the speaker's own <strong>voice, emotion and identity are lost</strong>, because the receiver speaks with its own voice.</p>
+</details>
+<details class="note">
+<summary>The trade-off in one line</summary>
+<p>Moving from <abbr title="Pulse Code Modulation">PCM</abbr> → source coding → recognition/synthesis gives a <strong>lower data rate</strong>, but needs <strong>more knowledge about speech</strong> at both ends and loses <strong>more naturalness</strong>. <abbr title="Pulse Code Modulation">PCM</abbr> sends everything; recognition/synthesis sends only the words.</p>
 </details>
 <h2 id="checkpoint">Checkpoint<a class="headerlink" href="#checkpoint" title="Permanent link">&para;</a></h2>
 <details class="question">

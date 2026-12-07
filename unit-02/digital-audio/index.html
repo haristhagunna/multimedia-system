@@ -1648,6 +1648,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#key-terms-explained-in-detail" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key terms explained in detail
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#checkpoint" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -6455,6 +6466,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#key-terms-explained-in-detail" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key terms explained in detail
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#checkpoint" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -6483,7 +6505,7 @@
 
 
 <h1 id="digital-audio-and-file-formats">Digital Audio and File Formats<a class="headerlink" href="#digital-audio-and-file-formats" title="Permanent link">&para;</a></h1>
-<p class="page-meta"><span>Unit 2</span><span>Notes</span><span>6 min read</span></p>
+<p class="page-meta"><span>Unit 2</span><span>Notes</span><span>11 min read</span></p>
 <div class="track-slot" data-unit="2" data-page="digital-audio"></div>
 
 <h2 id="computer-representation-of-sound">Computer representation of sound<a class="headerlink" href="#computer-representation-of-sound" title="Permanent link">&para;</a></h2>
@@ -6704,6 +6726,69 @@
 <details class="question">
 <summary>Think: Find the size of a 1-minute stereo recording at 22,050 Hz, 16-bit.</summary>
 <p>S = 22,050 × 16/8 × 2 × 60 = <strong>5,292,000 bytes</strong> ÷ 1024 = 5,167.97 KB ÷ 1024 ≈ <strong>5.05 MB</strong>.</p>
+</details>
+<h2 id="key-terms-explained-in-detail">Key terms explained in detail<a class="headerlink" href="#key-terms-explained-in-detail" title="Permanent link">&para;</a></h2>
+<details class="note">
+<summary>Analog versus digital</summary>
+<p>An <strong>analog</strong> signal is <strong>continuous</strong>: it can take any value at any instant, like the smooth pressure wave from a singer or the voltage from a microphone. A <strong>digital</strong> signal is a list of <strong>numbers</strong>, measured only at certain instants and stored with limited precision. Computers can only store and process numbers, so sound must be made digital first. Digital audio can be copied, edited and sent without getting worse, whereas an old cassette tape lost quality with every copy.</p>
+</details>
+<details class="note">
+<summary>Sample and sampling</summary>
+<p>A <strong>sample</strong> is <strong>one measurement</strong> of the wave's height (amplitude) at one instant. <strong>Sampling</strong> means taking these measurements at <strong>equal time steps</strong>. At 44,100 Hz, one sample is taken every 1/44,100 s ≈ 22.7 microseconds. The <abbr title="Analog-to-Digital Converter">ADC</abbr> holds the voltage steady for a moment while it measures (this is called <strong>sample-and-hold</strong>).</p>
+</details>
+<details class="note">
+<summary><abbr title="Analog-to-Digital Converter">ADC</abbr> and DAC</summary>
+<ul>
+<li><strong><abbr title="Analog-to-Digital Converter">ADC</abbr> (Analog-to-Digital Converter):</strong> samples the voltage, rounds each sample to the nearest level (quantization) and outputs it as a binary number. It is found in every microphone input, phone and sound card.</li>
+<li><strong>DAC (Digital-to-Analog Converter):</strong> turns the numbers back into a voltage, and a smoothing (reconstruction) filter removes the steps before the speaker. Your phone's headphone output or Bluetooth earbuds contain a DAC.</li>
+</ul>
+</details>
+<details class="note">
+<summary>Nyquist theorem and aliasing, explained simply</summary>
+<p>To capture a wave you need <strong>at least two samples in every cycle</strong>: one near the top and one near the bottom. So the sampling rate must be at least <strong>twice</strong> the highest frequency in the sound: f_s ≥ 2 f_max. Half the sampling rate, <strong>f_s / 2</strong>, is called the <strong>Nyquist frequency</strong>.</p>
+<p>If a sound <strong>higher</strong> than the Nyquist frequency gets in, it is not simply lost: it is measured too rarely and comes out as a <strong>false lower tone</strong>. This error is called <strong>aliasing</strong>. You have seen the same effect in videos, where a fast-turning bike or car wheel seems to turn slowly or even backwards: the camera "samples" too slowly.</p>
+<p>To prevent it, an <strong>anti-aliasing filter</strong> (a low-pass filter) removes everything above the Nyquist frequency <strong>before</strong> sampling. Try the "Aliasing demo" preset in the simulation above.</p>
+</details>
+<details class="note">
+<summary>Why 44.1 kHz and not exactly 40 kHz?</summary>
+<p>Human hearing reaches about 20 kHz, so Nyquist needs at least 40 kHz. Real anti-aliasing filters cannot cut off sharply at exactly 20 kHz; they need a little <strong>room to roll off</strong>. 44.1 kHz puts the Nyquist frequency at 22.05 kHz, leaving a 2 kHz <strong>guard band</strong> for the filter. (The exact number 44,100 also fitted the video-tape equipment used to master the first CDs.) Video and <abbr title="Digital Versatile Disc">DVD</abbr> use <strong>48 kHz</strong> for the same reason.</p>
+</details>
+<details class="note">
+<summary>Quantization, levels and quantization error</summary>
+<p>After sampling, each measurement must be stored as one of a <strong>fixed set of levels</strong>. With b bits there are <strong>2ᵇ levels</strong>. The true value is <strong>rounded</strong> to the nearest level, and the small difference between the true and the rounded value is the <strong>quantization error</strong>. Across many samples, this error sounds like a faint <strong>hiss</strong> called <strong>quantization noise</strong>.</p>
+<p>Each extra bit doubles the number of levels and halves the error, improving the signal-to-quantization-noise ratio by about <strong>6 dB</strong>: SQNR ≈ 6.02 × b + 1.76 dB. So 8-bit audio gives about 50 dB (hiss is audible), and 16-bit audio gives about 98 dB (silent in practice).</p>
+</details>
+<details class="note">
+<summary>Resolution, bit depth and dynamic range</summary>
+<p><strong>Resolution</strong> or <strong>bit depth</strong> is the number of bits per sample. <strong>Dynamic range</strong> is the gap between the quietest and the loudest sound the system can store, roughly 6 dB per bit: <strong>8-bit ≈ 48 dB, 16-bit ≈ 96 dB, 24-bit ≈ 144 dB</strong>. More bits let both a soft whisper and a loud drum be recorded cleanly in the same file.</p>
+</details>
+<details class="note">
+<summary>Channels: mono, stereo and surround</summary>
+<p>A <strong>channel</strong> is one separate stream of samples feeding one speaker. <strong>Mono</strong> has 1 channel (phone calls, FM news), <strong>stereo</strong> has 2 (left and right, so instruments seem to come from different places), and <strong>5.1 surround</strong> has 6 (cinema halls and home theatres). Each channel multiplies the file size, which is why <strong>C</strong> is in the formula.</p>
+</details>
+<details class="note">
+<summary>Bit rate (data rate)</summary>
+<p>The <strong>bit rate</strong> is the number of bits needed for <strong>one second</strong> of audio: bit rate = R × b × C bits per second. For a CD: 44,100 × 16 × 2 = <strong>1,411,200 bit/s ≈ 1.41 Mbit/s</strong>. For a phone call: 8,000 × 8 × 1 = <strong>64 kbit/s</strong>. When an MP3 is labelled "128 kbps", that number is its bit rate <strong>after</strong> compression, about 11 times smaller than CD.</p>
+</details>
+<details class="note">
+<summary>Bits, bytes, KB and MB</summary>
+<p><strong>8 bits = 1 byte</strong>, which is why the file-size formula divides b by 8. In this course <strong>1 KB = 1,024 bytes</strong> and <strong>1 MB = 1,024 KB = 1,048,576 bytes</strong> (powers of 2, as used by computer memory). Some disk makers use 1,000 instead, so a "500 GB" drive shows less space in Windows.</p>
+</details>
+<details class="note">
+<summary>Compression, codec and compression ratio</summary>
+<p><strong>Compression</strong> makes a file smaller. A <strong>codec</strong> (coder–decoder) is the software that compresses and decompresses, such as the MP3 or <abbr title="Advanced Audio Coding">AAC</abbr> codec. The <strong>compression ratio</strong> compares the sizes: <abbr title="Moving Picture Experts Group">MPEG</abbr> audio at <strong>14 : 1</strong> means the compressed file is about 1/14 of the original.</p>
+<ul>
+<li><strong>Lossless</strong> compression (FLAC, ALAC, ZIP) finds patterns and repeats and stores them more efficiently. After decompression you get back <strong>exactly</strong> the original samples, like unzipping a file.</li>
+<li><strong>Lossy</strong> compression (MP3, <abbr title="Advanced Audio Coding">AAC</abbr>, OGG) <strong>throws away</strong> what the ear is unlikely to notice, such as very quiet sounds hidden next to loud ones (<strong>masking</strong>). It saves far more space, but the removed details are gone for ever.</li>
+</ul>
+</details>
+<details class="note">
+<summary>Streaming</summary>
+<p><strong>Streaming</strong> plays audio <strong>while it is still downloading</strong>, from a small buffer, instead of waiting for the whole file. RealAudio made this popular in the 1990s; today Spotify, YouTube and online FM radio stations stream with codecs such as <abbr title="Advanced Audio Coding">AAC</abbr> and Opus.</p>
+</details>
+<details class="note">
+<summary>RIFF, <abbr title="Pulse Code Modulation">PCM</abbr> and the WAV format</summary>
+<p><strong>RIFF</strong> (Resource Interchange File Format) is a general container format from Microsoft and IBM: it stores data in labelled blocks called "chunks". <strong>WAV</strong> is RIFF used for audio. <strong><abbr title="Pulse Code Modulation">PCM</abbr></strong> (Pulse Code Modulation) means the samples are stored directly as numbers, without compression. A normal WAV file is simply a small header followed by <abbr title="Pulse Code Modulation">PCM</abbr> samples, which is why it is large but perfect in quality.</p>
 </details>
 <h2 id="checkpoint">Checkpoint<a class="headerlink" href="#checkpoint" title="Permanent link">&para;</a></h2>
 <details class="question">

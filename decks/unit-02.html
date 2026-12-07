@@ -272,6 +272,143 @@ body::before{content:'';position:fixed;left:0;right:0;top:0;height:3px;backgroun
 </tbody>
 </table><div class="callout"><div class="ct">Extra</div>
 <p>The course text links amplitude to loudness. The usual pairing for frequency is <strong>pitch</strong> (higher frequency, higher note); pitch is mentioned only later, in the speech section.</p>
+</div><aside class="notes">Source note: <a href="../../unit-02/sound-basics/">Basic Sound Concepts</a></aside></section><section class=""><h2><small>Amplitude</small>Pressure, intensity and decibels in detail <span style="opacity:.55;font-size:.6em">(1/11)</span></h2><p>The dB numbers above are easier to use once you know the two quantities behind them and why the scale is logarithmic.</p><h4>1. Sound pressure (p)</h4><ul><li class="fragment fade-up">Air around us is already at <strong>atmospheric pressure</strong>, about <strong>101,325 pascals (Pa)</strong>.</li><li class="fragment fade-up">A sound wave adds a <strong>tiny ripple</strong> on top of it: slightly higher pressure (<strong>compression</strong>), then slightly lower (<strong>rarefaction</strong>), again and again.</li><li class="fragment fade-up">The size of that ripple is the <strong>sound pressure</strong>, which is the <strong>amplitude</strong> of the wave.</li></ul><aside class="notes">Source note: <a href="../../unit-02/sound-basics/">Basic Sound Concepts</a></aside></section><section class="xdense"><h2><small>Amplitude</small>Pressure, intensity and decibels in detail <span style="opacity:.55;font-size:.6em">(2/11)</span></h2><ul>
+<li>The faintest 1 kHz sound a healthy young ear can hear has a pressure of only <strong>20 micropascals (20 µPa = 0.000 02 Pa)</strong>. This is the <strong>reference pressure p₀</strong>, and it is the "0 dB" point.</li>
+<li>Loud traffic at about 85 dB is only about <strong>0.36 Pa</strong>. Even a painful 130 dB sound is about <strong>63 Pa</strong>, still less than <strong>0.1%</strong> of atmospheric pressure.</li>
+</ul><h4>2. Pressure ratio (p / p₀)</h4><p>The <strong>pressure ratio</strong> asks: <em>how many times bigger is this sound's pressure than the faintest audible sound?</em></p><div class="arithmatex">\[\text{pressure ratio} = \frac{p}{p_0} \qquad\qquad L = 20 \log_{10}\!\left(\frac{p}{p_0}\right)\ \text{dB}\]</div><p>Example: a voice at 0.02 Pa has p/p₀ = 0.02 / 0.000 02 = <strong>1,000</strong>, so L = 20 × log₁₀(1000) = 20 × 3 = <strong>60 dB</strong>.</p><aside class="notes">Source note: <a href="../../unit-02/sound-basics/">Basic Sound Concepts</a></aside></section><section class="dense"><h2><small>Amplitude</small>Pressure, intensity and decibels in detail <span style="opacity:.55;font-size:.6em">(3/11)</span></h2><h4>3. Sound intensity (I)</h4><p><strong>Intensity</strong> is the <strong>power carried by the wave through each square metre</strong>, measured in <strong>watts per square metre (W/m²)</strong>. It tells you how much <strong>energy</strong> reaches your ear every second.</p><ul>
+<li>The reference intensity is <strong>I₀ = 10⁻¹² W/m²</strong> (one trillionth of a watt per square metre), the intensity of the faintest audible sound.</li>
+<li>The energy of a wave grows with the <strong>square</strong> of its amplitude, so <strong>intensity ∝ pressure²</strong>. Double the pressure and the intensity becomes <strong>4 times</strong> as big.</li>
+</ul><h4>4. Intensity ratio (I / I₀)</h4><p>The <strong>intensity ratio</strong> asks: <em>how many times more power does this sound carry than the faintest audible sound?</em></p><aside class="notes">Source note: <a href="../../unit-02/sound-basics/">Basic Sound Concepts</a></aside></section><section class="dense"><h2><small>Amplitude</small>Pressure, intensity and decibels in detail <span style="opacity:.55;font-size:.6em">(4/11)</span></h2><div class="arithmatex">\[\text{intensity ratio} = \frac{I}{I_0} \qquad\qquad L = 10 \log_{10}\!\left(\frac{I}{I_0}\right)\ \text{dB}\]</div><div class="callout"><div class="ct">Why 10 in one formula and 20 in the other?</div>
+<p>Both formulas give the <strong>same dB value</strong> for the same sound. Because I ∝ p², the intensity ratio is the <strong>square</strong> of the pressure ratio: I/I₀ = (p/p₀)². Taking the log of a square doubles it:
+10 log₁₀((p/p₀)²) = 2 × 10 log₁₀(p/p₀) = <strong>20 log₁₀(p/p₀)</strong>.
+So use <strong>10 × log</strong> for power or intensity ratios, and <strong>20 × log</strong> for pressure, amplitude or voltage ratios.</p>
+</div><h4>5. The full ladder with both ratios</h4><aside class="notes">Source note: <a href="../../unit-02/sound-basics/">Basic Sound Concepts</a></aside></section><section class="dense"><h2><small>Amplitude</small>Pressure, intensity and decibels in detail <span style="opacity:.55;font-size:.6em">(5/11)</span></h2><table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Pressure ratio p/p₀</th>
+<th>Intensity ratio I/I₀</th>
+<th>Sound pressure</th>
+<th>Nepali example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 dB</td>
+<td>1</td>
+<td>1</td>
+<td>20 µPa</td>
+<td>Threshold of hearing</td>
+</tr>
+<tr>
+<td>20 dB</td>
+<td>10</td>
+<td>100</td>
+<td>0.0002 Pa</td>
+<td>Leaves rustling in Shivapuri forest</td>
+</tr>
+<tr>
+<td>35 dB</td>
+<td>≈ 56</td>
+<td>≈ 3,160</td>
+<td>0.0011 Pa</td>
+<td>Quiet home at night</td>
+</tr>
+<tr>
+<td>60 dB</td>
+<td>1,000</td>
+<td>1,000,000 (10⁶)</td>
+<td>0.02 Pa</td>
+<td>Normal conversation</td>
+</tr>
+<tr>
+<td>70 dB</td>
+<td>≈ 3,160</td>
+<td>10,000,000 (10⁷)</td>
+<td>0.063 Pa</td>
+<td>Asan bazaar street</td>
+</tr>
+<tr>
+<td>85 dB</td>
+<td>≈ 17,800</td>
+<td>≈ 3.2 × 10⁸</td>
+<td>0.36 Pa</td>
+<td>Kalanki traffic jam: hearing risk starts with long exposure</td>
+</tr>
+<tr>
+<td>100 dB</td>
+<td>100,000 (10⁵)</td>
+<td>10¹⁰</td>
+<td>2 Pa</td>
+<td>Band baja at a wedding</td>
+</tr>
+<tr>
+<td>120 dB</td>
+<td>1,000,000 (10⁶)</td>
+<td>10¹²</td>
+<td>20 Pa</td>
+<td>Threshold of discomfort</td>
+</tr>
+<tr>
+<td>130 dB</td>
+<td>≈ 3,160,000</td>
+<td>10¹³</td>
+<td>63 Pa</td>
+<td>Threshold of pain</td>
+</tr>
+</tbody>
+</table><aside class="notes">Source note: <a href="../../unit-02/sound-basics/">Basic Sound Concepts</a></aside></section><section class="dense"><h2><small>Amplitude</small>Pressure, intensity and decibels in detail <span style="opacity:.55;font-size:.6em">(6/11)</span></h2><p>Read the last column against the first: from silence to pain, the <strong>intensity</strong> grows <strong>ten trillion times</strong> (10¹³), but the dB scale squeezes this into the easy range <strong>0 to 130</strong>. That is the main reason decibels are used.</p><h4>6. Why a logarithmic scale fits our ears</h4><ul><li class="fragment fade-up">Our ears do not judge loudness by "how many watts".</li><li class="fragment fade-up">They judge by <strong>ratios</strong>.</li><li class="fragment fade-up">Going from 1 to 2 units of power sounds like the same step as going from 1,000 to 2,000 units.</li><li class="fragment fade-up">A logarithm turns equal <strong>ratios</strong> into equal <strong>steps</strong>, which matches how we hear (the Weber–Fechner law).</li></ul><h4>7. Rules of thumb (worth learning)</h4><aside class="notes">Source note: <a href="../../unit-02/sound-basics/">Basic Sound Concepts</a></aside></section><section class=""><h2><small>Amplitude</small>Pressure, intensity and decibels in detail <span style="opacity:.55;font-size:.6em">(7/11)</span></h2><table>
+<thead>
+<tr>
+<th>Change in level</th>
+<th>Pressure becomes</th>
+<th>Intensity becomes</th>
+<th>How it sounds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>+3 dB</td>
+<td>× 1.41</td>
+<td><strong>× 2</strong></td>
+<td>Just noticeably louder</td>
+</tr>
+<tr>
+<td>+6 dB</td>
+<td><strong>× 2</strong></td>
+<td>× 4</td>
+<td>Clearly louder</td>
+</tr>
+<tr>
+<td>+10 dB</td>
+<td>× 3.16</td>
+<td><strong>× 10</strong></td>
+<td>About <strong>twice as loud</strong></td>
+</tr>
+<tr>
+<td>+20 dB</td>
+<td><strong>× 10</strong></td>
+<td>× 100</td>
+<td>About four times as loud</td>
+</tr>
+<tr>
+<td>−6 dB</td>
+<td>÷ 2</td>
+<td>÷ 4</td>
+<td>What happens when you <strong>double your distance</strong> from a small source</td>
+</tr>
+</tbody>
+</table><aside class="notes">Source note: <a href="../../unit-02/sound-basics/">Basic Sound Concepts</a></aside></section><section class=""><h2><small>Amplitude</small>Pressure, intensity and decibels in detail <span style="opacity:.55;font-size:.6em">(8/11)</span></h2><div class="callout ex"><div class="ct">Nepali example: two buses do not make 160 dB</div>
+<p>One bus horn measures 80 dB. Two identical horns together carry <strong>twice the intensity</strong>, and +3 dB means double intensity, so the total is <strong>83 dB</strong>, not 160 dB. Decibels of separate sources are <strong>never simply added</strong>: add the intensities, then convert back to dB.</p>
+</div><h4>8. Worked examples</h4><aside class="notes">Source note: <a href="../../unit-02/sound-basics/">Basic Sound Concepts</a></aside></section><section class=""><h2><small>Amplitude</small>Pressure, intensity and decibels in detail <span style="opacity:.55;font-size:.6em">(9/11)</span></h2><ol>
+<li class="fragment fade-up"><strong>Pressure to dB.</strong> A band baja produces 2 Pa. p/p₀ = 2 / 0.000 02 = 100,000 = 10⁵. L = 20 × log₁₀(10⁵) = 20 × 5 = <strong>100 dB</strong>.</li>
+<li class="fragment fade-up"><strong>Intensity to dB.</strong> A street has I = 10⁻⁵ W/m². I/I₀ = 10⁻⁵ / 10⁻¹² = 10⁷. L = 10 × 7 = <strong>70 dB</strong>.</li>
+<li class="fragment fade-up"><strong>Comparing two levels.</strong> How much more is 120 dB than 70 dB? The difference is 50 dB. Intensity ratio = 10^(50/10) = <strong>100,000 times</strong>; pressure ratio = 10^(50/20) ≈ <strong>316 times</strong>.</li>
+<li class="fragment fade-up"><strong>dB back to a ratio.</strong> Turn L into a ratio with <strong>I/I₀ = 10^(L/10)</strong> and <strong>p/p₀ = 10^(L/20)</strong>. For 85 dB: I/I₀ = 10^8.5 ≈ 3.2 × 10⁸ and p/p₀ = 10^4.25 ≈ 17,800.</li>
+</ol><aside class="notes">Source note: <a href="../../unit-02/sound-basics/">Basic Sound Concepts</a></aside></section><section class=""><h2><small>Amplitude</small>Pressure, intensity and decibels in detail <span style="opacity:.55;font-size:.6em">(10/11)</span></h2><div class="callout"><div class="ct">Extra: loudness also depends on frequency</div>
+<p>Two sounds with the same dB value can sound differently loud. The ear is most sensitive at about <strong>2–5 kHz</strong> (where many speech sounds lie) and much less sensitive to very low and very high tones. That is why sound meters often show <strong>dB(A)</strong>, a reading weighted to match the ear. You do not need dB(A) for the exam; just know that <strong>amplitude is physical, loudness is perceived</strong>.</p>
+</div><aside class="notes">Source note: <a href="../../unit-02/sound-basics/">Basic Sound Concepts</a></aside></section><section class=""><h2><small>Amplitude</small>Pressure, intensity and decibels in detail <span style="opacity:.55;font-size:.6em">(11/11)</span></h2><div class="callout exam"><div class="ct">Exam tip</div>
+<p>If asked to "explain amplitude and its unit", write: amplitude = displacement of air pressure from its mean value; perceived as loudness; measured in dB; <strong>L = 20 log₁₀(p/p₀) = 10 log₁₀(I/I₀)</strong> with p₀ = 20 µPa and I₀ = 10⁻¹² W/m²; then give two levels from the table (for example 35 dB quiet home, 120 dB discomfort).</p>
 </div><aside class="notes">Source note: <a href="../../unit-02/sound-basics/">Basic Sound Concepts</a></aside></section><section class=""><h2><small>Basic Sound Concepts</small>Sound versus audio <span style="opacity:.55;font-size:.6em">(1/2)</span></h2><table>
 <thead>
 <tr>
@@ -297,9 +434,42 @@ body::before{content:'';position:fixed;left:0;right:0;top:0;height:3px;backgroun
 <td>A signal made from that wave</td>
 </tr>
 </tbody>
-</table><p>A <strong>microphone</strong> is the bridge: the sound field moves its surface according to the varying pressure, and a <strong>transducer</strong> converts this energy into a voltage level (electrical energy).</p><aside class="notes">Source note: <a href="../../unit-02/sound-basics/">Basic Sound Concepts</a></aside></section><section class="dense"><h2><small>Basic Sound Concepts</small>Sound versus audio <span style="opacity:.55;font-size:.6em">(2/2)</span></h2><div class="callout exam"><div class="ct">Exam tip</div>
+</table><p>A <strong>microphone</strong> is the bridge: the sound field moves its surface according to the varying pressure, and a <strong>transducer</strong> converts this energy into a voltage level (electrical energy).</p><aside class="notes">Source note: <a href="../../unit-02/sound-basics/">Basic Sound Concepts</a></aside></section><section class=""><h2><small>Basic Sound Concepts</small>Sound versus audio <span style="opacity:.55;font-size:.6em">(2/2)</span></h2><div class="callout exam"><div class="ct">Exam tip</div>
 <p>"Differentiate sound and audio" is a classic short question. Write both rows: <strong>mechanical wave energy versus electrical signal</strong>, and <strong>action versus end result</strong>.</p>
-</div><h3>Checkpoint</h3><div class="chk"><div class="lab">Check yourself</div><p class="q">Define frequency and give the audible range.</p><div class="fragment ans">
+</div><h3>Key terms explained in detail</h3><p>Open any term you are not fully sure about.</p><aside class="notes">Source note: <a href="../../unit-02/sound-basics/">Basic Sound Concepts</a></aside></section><section class="xdense"><h2><small>Basic Sound Concepts</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(2/12)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Vibration and medium: why sound needs air</p><div class="fragment ans">
+<p>Sound is made by something <strong>vibrating</strong>: a guitar string, a madal skin, your vocal cords. The vibration pushes and pulls the air molecules next to it, and they push their neighbours, so the disturbance travels outwards. The air itself does <strong>not</strong> travel to your ear; only the <strong>pattern of pushing</strong> does.</p>
+<p>Because sound needs molecules to pass the push along, it needs a <strong>medium</strong> (air, water, a wall, the ground). In empty space (a vacuum) there is no sound. In air at room temperature sound travels at about <strong>343 m/s</strong>. It travels faster in water (about 1,480 m/s) and faster still in steel (about 5,000 m/s).</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/sound-basics/">Basic Sound Concepts</a></aside></section><section class="xdense"><h2><small>Basic Sound Concepts</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(3/12)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Compression, rarefaction and longitudinal waves</p><div class="fragment ans">
+<p>When the vibrating object moves forward, it squeezes air molecules together: a region of <strong>higher</strong> pressure called a <strong>compression</strong>. When it moves back, it leaves a region of <strong>lower</strong> pressure called a <strong>rarefaction</strong>. A sound wave is a moving chain of compressions and rarefactions.</p>
+<p>The molecules move <strong>back and forth in the same direction</strong> as the wave travels, so sound in air is a <strong>longitudinal wave</strong>. (A wave on a rope, where the rope moves up and down while the wave moves sideways, is a <em>transverse</em> wave.) When we draw sound as a "wavy line", the line is a <strong>graph of pressure against time</strong>, not a picture of the air's shape.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/sound-basics/">Basic Sound Concepts</a></aside></section><section class=""><h2><small>Basic Sound Concepts</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(4/12)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Mean (quiescent or idle) value</p><div class="fragment ans">
+<p>The <strong>mean value</strong> is the air pressure when there is <strong>no sound</strong>: ordinary atmospheric pressure. It is the middle line of the waveform graph. "Quiescent" and "idle" both mean "at rest". Amplitude is measured <strong>from this middle line</strong> to a peak, so a silent room has zero amplitude even though the air pressure is about 101,325 Pa.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/sound-basics/">Basic Sound Concepts</a></aside></section><section class="xdense"><h2><small>Basic Sound Concepts</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(5/12)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Period, frequency and wavelength together</p><div class="fragment ans">
+<ul>
+<li><strong>Period (T):</strong> the time for one complete repeat of the wave, in seconds.</li>
+<li><strong>Frequency (f):</strong> how many repeats happen in one second, in hertz. f = 1/T.</li>
+<li><strong>Wavelength (λ):</strong> the <strong>distance</strong> in metres between two neighbouring compressions. λ = v / f, where v ≈ 343 m/s in air.</li>
+</ul>
+<p>Example: the A note at 440 Hz has T = 1/440 ≈ 2.27 ms and λ = 343/440 ≈ 0.78 m. A deep 50 Hz hum has λ ≈ 6.9 m, which is why bass passes easily through walls and around buildings.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/sound-basics/">Basic Sound Concepts</a></aside></section><section class="dense"><h2><small>Basic Sound Concepts</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(6/12)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Pitch versus frequency</p><div class="fragment ans">
+<p><strong>Frequency</strong> is a physical measurement (Hz). <strong>Pitch</strong> is what we <strong>perceive</strong>: how "high" or "low" a sound seems. Higher frequency gives higher pitch, but the relationship is <strong>not a straight line</strong>. Our ears hear <strong>ratios</strong>: every doubling of frequency (an <strong>octave</strong>, such as 220 Hz → 440 Hz → 880 Hz) sounds like the same step up. This is why the speech page says pitch is "not proportional to frequency".</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/sound-basics/">Basic Sound Concepts</a></aside></section><section class="dense"><h2><small>Basic Sound Concepts</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(7/12)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Fundamental frequency and harmonics</p><div class="fragment ans">
+<p>A periodic sound from a real instrument or voice is not one pure sine wave. It is a sum of sine waves at f₀, 2f₀, 3f₀ and so on. The lowest, <strong>f₀</strong>, is the <strong>fundamental frequency</strong> and sets the pitch. The others are <strong>harmonics</strong> (overtones). The <strong>strength of each harmonic</strong> is what makes a flute, a sarangi and a human voice sound different on the same note; this quality is called <strong>timbre</strong>. Try it in the "Periodic and non-periodic sound" simulation above.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/sound-basics/">Basic Sound Concepts</a></aside></section><section class=""><h2><small>Basic Sound Concepts</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(8/12)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Hertz (Hz), kHz, cps</p><div class="fragment ans">
+<p><strong>1 hertz = 1 cycle per second (cps).</strong> 1 kHz = 1,000 Hz, 1 MHz = 10⁶ Hz, 1 GHz = 10⁹ Hz and 1 THz = 10¹² Hz. The unit is named after the German physicist Heinrich Hertz.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/sound-basics/">Basic Sound Concepts</a></aside></section><section class="xdense"><h2><small>Basic Sound Concepts</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(9/12)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Infrasound, ultrasound and hypersound in daily life</p><div class="fragment ans">
+<ul>
+<li><strong>Infrasound (below 20 Hz):</strong> produced by earthquakes, landslides, thunder and large machines. Elephants use it to communicate over kilometres. We cannot hear it, but we can sometimes <strong>feel</strong> it as a vibration.</li>
+<li><strong>Ultrasound (20 kHz – 1 GHz):</strong> used in <strong>hospital ultrasound scans</strong> (pregnancy check-ups at Paropakar Maternity Hospital, for example), by bats to find insects, in dog whistles and in cleaning machines.</li>
+<li><strong>Hypersound (1 GHz – 10 THz):</strong> vibrations at this level travel only inside solids and crystals; it is studied in physics laboratories, not heard in daily life.</li>
+</ul>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/sound-basics/">Basic Sound Concepts</a></aside></section><section class=""><h2><small>Basic Sound Concepts</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(10/12)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Acoustic signal and speech</p><div class="fragment ans">
+<p><strong>Acoustic</strong> means "related to sound". An <strong>acoustic signal</strong> is a sound wave carrying information. <strong>Speech</strong> is the acoustic signal humans make with their lungs, vocal cords, tongue and lips to communicate.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/sound-basics/">Basic Sound Concepts</a></aside></section><section class="dense"><h2><small>Basic Sound Concepts</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(11/12)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Transducer and microphone</p><div class="fragment ans">
+<p>A <strong>transducer</strong> is any device that <strong>converts one form of energy into another</strong>. A <strong>microphone</strong> converts sound (mechanical pressure energy) into an electrical voltage: the sound pushes a thin diaphragm, and its movement creates a matching voltage. A <strong>loudspeaker</strong> is a transducer working the other way, from voltage back to sound. Every audio system starts and ends with a transducer.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/sound-basics/">Basic Sound Concepts</a></aside></section><section class="dense"><h2><small>Basic Sound Concepts</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(12/12)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Decibel (dB): what the word means</p><div class="fragment ans">
+<p>The <strong>bel</strong> (after Alexander Graham Bell) is the log₁₀ of a power ratio. It is too large for everyday use, so we use a tenth of it, the <strong>deci-bel</strong>. A decibel value is always a <strong>comparison with a reference</strong>. In sound, <strong>dB SPL</strong> (sound pressure level) compares with 20 µPa, the threshold of hearing. See "Pressure, intensity and decibels in detail" above for the full explanation.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/sound-basics/">Basic Sound Concepts</a></aside></section><section class=""><h2><small>Basic Sound Concepts</small>Checkpoint <span style="opacity:.55;font-size:.6em">(1/3)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Define frequency and give the audible range.</p><div class="fragment ans">
 <p>Frequency is the <strong>reciprocal of the period</strong>: the number of periods per second, measured in hertz. The human audible range is <strong>20 Hz to 20 kHz</strong>.</p>
 </div></div><aside class="notes">Source note: <a href="../../unit-02/sound-basics/">Basic Sound Concepts</a></aside></section><section class=""><h2><small>Basic Sound Concepts</small>Checkpoint <span style="opacity:.55;font-size:.6em">(2/3)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">What does amplitude determine, and how is it measured?</p><div class="fragment ans">
 <p>Amplitude is the displacement of the air pressure wave from its mean value. Humans perceive it as <strong>loudness</strong> and it is measured in <strong>decibels</strong>.</p>
@@ -310,7 +480,7 @@ body::before{content:'';position:fixed;left:0;right:0;top:0;height:3px;backgroun
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-07T15:07:40.385640</dc:date>
+    <dc:date>2026-12-07T16:22:03.945065</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -541,7 +711,7 @@ L 155.955918 114.265486
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-07T15:07:40.439296</dc:date>
+    <dc:date>2026-12-07T16:22:03.967113</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -695,7 +865,7 @@ L 563.76 188.712
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-07T15:07:44.176098</dc:date>
+    <dc:date>2026-12-07T16:22:05.518983</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -1310,7 +1480,7 @@ L 563.76 230.790281
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-07T15:07:40.532976</dc:date>
+    <dc:date>2026-12-07T16:22:04.058456</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -2020,7 +2190,43 @@ L 366.818824 245.094363
 <td>Archiving, high-quality playback</td>
 </tr>
 </tbody>
-</table><aside class="notes">Source note: <a href="../../unit-02/digital-audio/">Digital Audio and File Formats</a></aside></section><section class=""><h2><small>Digital Audio and File Formats</small>Checkpoint <span style="opacity:.55;font-size:.6em">(1/3)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">State the Nyquist theorem and use it for a 44,100 Hz sampling rate.</p><div class="fragment ans">
+</table><aside class="notes">Source note: <a href="../../unit-02/digital-audio/">Digital Audio and File Formats</a></aside></section><section class="dense"><h2><small>Digital Audio and File Formats</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(1/13)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Analog versus digital</p><div class="fragment ans">
+<p>An <strong>analog</strong> signal is <strong>continuous</strong>: it can take any value at any instant, like the smooth pressure wave from a singer or the voltage from a microphone. A <strong>digital</strong> signal is a list of <strong>numbers</strong>, measured only at certain instants and stored with limited precision. Computers can only store and process numbers, so sound must be made digital first. Digital audio can be copied, edited and sent without getting worse, whereas an old cassette tape lost quality with every copy.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/digital-audio/">Digital Audio and File Formats</a></aside></section><section class=""><h2><small>Digital Audio and File Formats</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(2/13)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Sample and sampling</p><div class="fragment ans">
+<p>A <strong>sample</strong> is <strong>one measurement</strong> of the wave's height (amplitude) at one instant. <strong>Sampling</strong> means taking these measurements at <strong>equal time steps</strong>. At 44,100 Hz, one sample is taken every 1/44,100 s ≈ 22.7 microseconds. The ADC holds the voltage steady for a moment while it measures (this is called <strong>sample-and-hold</strong>).</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/digital-audio/">Digital Audio and File Formats</a></aside></section><section class="dense"><h2><small>Digital Audio and File Formats</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(3/13)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">ADC and DAC</p><div class="fragment ans">
+<ul>
+<li><strong>ADC (Analog-to-Digital Converter):</strong> samples the voltage, rounds each sample to the nearest level (quantization) and outputs it as a binary number. It is found in every microphone input, phone and sound card.</li>
+<li><strong>DAC (Digital-to-Analog Converter):</strong> turns the numbers back into a voltage, and a smoothing (reconstruction) filter removes the steps before the speaker. Your phone's headphone output or Bluetooth earbuds contain a DAC.</li>
+</ul>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/digital-audio/">Digital Audio and File Formats</a></aside></section><section class="xdense"><h2><small>Digital Audio and File Formats</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(4/13)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Nyquist theorem and aliasing, explained simply</p><div class="fragment ans">
+<p>To capture a wave you need <strong>at least two samples in every cycle</strong>: one near the top and one near the bottom. So the sampling rate must be at least <strong>twice</strong> the highest frequency in the sound: f_s ≥ 2 f_max. Half the sampling rate, <strong>f_s / 2</strong>, is called the <strong>Nyquist frequency</strong>.</p>
+<p>If a sound <strong>higher</strong> than the Nyquist frequency gets in, it is not simply lost: it is measured too rarely and comes out as a <strong>false lower tone</strong>. This error is called <strong>aliasing</strong>. You have seen the same effect in videos, where a fast-turning bike or car wheel seems to turn slowly or even backwards: the camera "samples" too slowly.</p>
+<p>To prevent it, an <strong>anti-aliasing filter</strong> (a low-pass filter) removes everything above the Nyquist frequency <strong>before</strong> sampling. Try the "Aliasing demo" preset in the simulation above.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/digital-audio/">Digital Audio and File Formats</a></aside></section><section class="dense"><h2><small>Digital Audio and File Formats</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(5/13)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Why 44.1 kHz and not exactly 40 kHz?</p><div class="fragment ans">
+<p>Human hearing reaches about 20 kHz, so Nyquist needs at least 40 kHz. Real anti-aliasing filters cannot cut off sharply at exactly 20 kHz; they need a little <strong>room to roll off</strong>. 44.1 kHz puts the Nyquist frequency at 22.05 kHz, leaving a 2 kHz <strong>guard band</strong> for the filter. (The exact number 44,100 also fitted the video-tape equipment used to master the first CDs.) Video and DVD use <strong>48 kHz</strong> for the same reason.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/digital-audio/">Digital Audio and File Formats</a></aside></section><section class="xdense"><h2><small>Digital Audio and File Formats</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(6/13)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Quantization, levels and quantization error</p><div class="fragment ans">
+<p>After sampling, each measurement must be stored as one of a <strong>fixed set of levels</strong>. With b bits there are <strong>2ᵇ levels</strong>. The true value is <strong>rounded</strong> to the nearest level, and the small difference between the true and the rounded value is the <strong>quantization error</strong>. Across many samples, this error sounds like a faint <strong>hiss</strong> called <strong>quantization noise</strong>.</p>
+<p>Each extra bit doubles the number of levels and halves the error, improving the signal-to-quantization-noise ratio by about <strong>6 dB</strong>: SQNR ≈ 6.02 × b + 1.76 dB. So 8-bit audio gives about 50 dB (hiss is audible), and 16-bit audio gives about 98 dB (silent in practice).</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/digital-audio/">Digital Audio and File Formats</a></aside></section><section class=""><h2><small>Digital Audio and File Formats</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(7/13)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Resolution, bit depth and dynamic range</p><div class="fragment ans">
+<p><strong>Resolution</strong> or <strong>bit depth</strong> is the number of bits per sample. <strong>Dynamic range</strong> is the gap between the quietest and the loudest sound the system can store, roughly 6 dB per bit: <strong>8-bit ≈ 48 dB, 16-bit ≈ 96 dB, 24-bit ≈ 144 dB</strong>. More bits let both a soft whisper and a loud drum be recorded cleanly in the same file.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/digital-audio/">Digital Audio and File Formats</a></aside></section><section class=""><h2><small>Digital Audio and File Formats</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(8/13)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Channels: mono, stereo and surround</p><div class="fragment ans">
+<p>A <strong>channel</strong> is one separate stream of samples feeding one speaker. <strong>Mono</strong> has 1 channel (phone calls, FM news), <strong>stereo</strong> has 2 (left and right, so instruments seem to come from different places), and <strong>5.1 surround</strong> has 6 (cinema halls and home theatres). Each channel multiplies the file size, which is why <strong>C</strong> is in the formula.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/digital-audio/">Digital Audio and File Formats</a></aside></section><section class=""><h2><small>Digital Audio and File Formats</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(9/13)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Bit rate (data rate)</p><div class="fragment ans">
+<p>The <strong>bit rate</strong> is the number of bits needed for <strong>one second</strong> of audio: bit rate = R × b × C bits per second. For a CD: 44,100 × 16 × 2 = <strong>1,411,200 bit/s ≈ 1.41 Mbit/s</strong>. For a phone call: 8,000 × 8 × 1 = <strong>64 kbit/s</strong>. When an MP3 is labelled "128 kbps", that number is its bit rate <strong>after</strong> compression, about 11 times smaller than CD.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/digital-audio/">Digital Audio and File Formats</a></aside></section><section class=""><h2><small>Digital Audio and File Formats</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(10/13)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Bits, bytes, KB and MB</p><div class="fragment ans">
+<p><strong>8 bits = 1 byte</strong>, which is why the file-size formula divides b by 8. In this course <strong>1 KB = 1,024 bytes</strong> and <strong>1 MB = 1,024 KB = 1,048,576 bytes</strong> (powers of 2, as used by computer memory). Some disk makers use 1,000 instead, so a "500 GB" drive shows less space in Windows.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/digital-audio/">Digital Audio and File Formats</a></aside></section><section class="xdense"><h2><small>Digital Audio and File Formats</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(11/13)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Compression, codec and compression ratio</p><div class="fragment ans">
+<p><strong>Compression</strong> makes a file smaller. A <strong>codec</strong> (coder–decoder) is the software that compresses and decompresses, such as the MP3 or AAC codec. The <strong>compression ratio</strong> compares the sizes: MPEG audio at <strong>14 : 1</strong> means the compressed file is about 1/14 of the original.</p>
+<ul>
+<li><strong>Lossless</strong> compression (FLAC, ALAC, ZIP) finds patterns and repeats and stores them more efficiently. After decompression you get back <strong>exactly</strong> the original samples, like unzipping a file.</li>
+<li><strong>Lossy</strong> compression (MP3, AAC, OGG) <strong>throws away</strong> what the ear is unlikely to notice, such as very quiet sounds hidden next to loud ones (<strong>masking</strong>). It saves far more space, but the removed details are gone for ever.</li>
+</ul>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/digital-audio/">Digital Audio and File Formats</a></aside></section><section class=""><h2><small>Digital Audio and File Formats</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(12/13)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Streaming</p><div class="fragment ans">
+<p><strong>Streaming</strong> plays audio <strong>while it is still downloading</strong>, from a small buffer, instead of waiting for the whole file. RealAudio made this popular in the 1990s; today Spotify, YouTube and online FM radio stations stream with codecs such as AAC and Opus.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/digital-audio/">Digital Audio and File Formats</a></aside></section><section class="dense"><h2><small>Digital Audio and File Formats</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(13/13)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">RIFF, PCM and the WAV format</p><div class="fragment ans">
+<p><strong>RIFF</strong> (Resource Interchange File Format) is a general container format from Microsoft and IBM: it stores data in labelled blocks called "chunks". <strong>WAV</strong> is RIFF used for audio. <strong>PCM</strong> (Pulse Code Modulation) means the samples are stored directly as numbers, without compression. A normal WAV file is simply a small header followed by PCM samples, which is why it is large but perfect in quality.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/digital-audio/">Digital Audio and File Formats</a></aside></section><section class=""><h2><small>Digital Audio and File Formats</small>Checkpoint <span style="opacity:.55;font-size:.6em">(1/3)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">State the Nyquist theorem and use it for a 44,100 Hz sampling rate.</p><div class="fragment ans">
 <p>For lossless digitization, the sampling rate must be <strong>at least twice the maximum frequency</strong>. At 44,100 Hz the highest frequency that can be represented is <strong>22,050 Hz</strong>.</p>
 </div></div><aside class="notes">Source note: <a href="../../unit-02/digital-audio/">Digital Audio and File Formats</a></aside></section><section class=""><h2><small>Digital Audio and File Formats</small>Checkpoint <span style="opacity:.55;font-size:.6em">(2/3)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Calculate the size of 10 seconds of stereo audio at 44.1 kHz and 16 bits.</p><div class="fragment ans">
 <p>S = 44100 × (16/8) × 2 × 10 = <strong>1,764,000 bytes</strong>, which is about <strong>1722.7 KB</strong> or <strong>1.68 MB</strong>.</p>
@@ -2031,7 +2237,7 @@ L 366.818824 245.094363
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-07T15:07:40.596242</dc:date>
+    <dc:date>2026-12-07T16:22:04.080549</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -2625,7 +2831,7 @@ L 368.762109 46.705
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-07T15:07:40.704409</dc:date>
+    <dc:date>2026-12-07T16:22:04.117829</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -3050,7 +3256,58 @@ L 613.479687 224.372187
 <td>Cakewalk Express, Home Studio, Professional; Cubasis; Encore; Voyetra MIDI Orchestrator Plus</td>
 </tr>
 </tbody>
-</table><p><strong>Configuration:</strong> like audio devices, MIDI devices <strong>require a driver</strong>. Select and configure the MIDI device from the <strong>control panel</strong>.</p><aside class="notes">Source note: <a href="../../unit-02/midi/">MIDI</a></aside></section><section class="xdense"><h2><small>MIDI</small>Checkpoint <span style="opacity:.55;font-size:.6em">(1/2)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Name the two components of a MIDI interface.</p><div class="fragment ans">
+</table><p><strong>Configuration:</strong> like audio devices, MIDI devices <strong>require a driver</strong>. Select and configure the MIDI device from the <strong>control panel</strong>.</p><aside class="notes">Source note: <a href="../../unit-02/midi/">MIDI</a></aside></section><section class="dense"><h2><small>MIDI</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(1/15)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Symbolic music: a score, not a recording</p><div class="fragment ans">
+<p>A WAV file is like a <strong>photograph</strong> of the sound. A MIDI file is like the <strong>sheet music</strong>: "play C4, loudly, on a piano, for half a beat". The receiving device creates the actual sound with its own instruments. The same MIDI file can sound quite different on a cheap phone and on a professional synthesizer, just as the same song sounds different when two people play it.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/midi/">MIDI</a></aside></section><section class="dense"><h2><small>MIDI</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(2/15)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Synthesizer, sound module and MIDI keyboard</p><div class="fragment ans">
+<ul>
+<li>A <strong>synthesizer</strong> <strong>generates</strong> sound electronically, from oscillators or stored instrument samples.</li>
+<li>A <strong>sound module</strong> is a synthesizer without keys: it only listens to MIDI messages and plays them.</li>
+<li>A <strong>MIDI keyboard (controller)</strong> often makes <strong>no sound by itself</strong>: it only sends MIDI messages to a computer or synthesizer when you press its keys.</li>
+</ul>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/midi/">MIDI</a></aside></section><section class=""><h2><small>MIDI</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(3/15)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">MIDI port and MIDI cable</p><div class="fragment ans">
+<p>Classic MIDI hardware uses round <strong>5-pin DIN</strong> sockets labelled <strong>IN</strong>, <strong>OUT</strong> and <strong>THRU</strong> (THRU passes a copy onward to chain devices), and sends data at <strong>31,250 bits per second</strong>. That is slow by today's standards but plenty for note messages. Most modern keyboards send the same MIDI messages over <strong>USB</strong> or Bluetooth.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/midi/">MIDI</a></aside></section><section class="xdense"><h2><small>MIDI</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(4/15)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">MIDI message: status byte and data bytes</p><div class="fragment ans">
+<p>A MIDI message is a few <strong>bytes</strong>:</p>
+<ul>
+<li>The first is the <strong>status byte</strong>, which starts with bit <strong>1</strong>. Its first 4 bits say <strong>what</strong> to do (for example 1001 = Note On) and its last 4 bits say <strong>which channel</strong> (0000 to 1111 = channels 1 to 16).</li>
+<li>It is followed by one or two <strong>data bytes</strong>, which start with bit <strong>0</strong>, so each holds a value <strong>0 to 127</strong>.</li>
+</ul>
+<p>Example: <strong>90 3C 64</strong> (hex) = Note On, channel 1, note 60 (middle C), velocity 100. You can watch real messages in the keyboard simulation above.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/midi/">MIDI</a></aside></section><section class=""><h2><small>MIDI</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(5/15)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Note number and velocity</p><div class="fragment ans">
+<ul>
+<li>The <strong>note number</strong> (0–127) says <strong>which key</strong>: 60 is middle C (C4), and each step up is one semitone (61 = C♯4, 69 = A4 = 440 Hz).</li>
+<li><strong>Velocity</strong> (1–127) says <strong>how hard</strong> the key was hit, which usually means how loud the note is. A Note On with velocity 0 is treated as a Note Off.</li>
+</ul>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/midi/">MIDI</a></aside></section><section class=""><h2><small>MIDI</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(6/15)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Note On, Note Off and Program Change</p><div class="fragment ans">
+<ul>
+<li><strong>Note On</strong> (status 9n) starts a note.</li>
+<li><strong>Note Off</strong> (status 8n) ends it. MIDI does not store a note's length; the length is simply the time between its On and Off messages.</li>
+<li><strong>Program Change</strong> (status Cn) chooses the <strong>instrument</strong> (program) for channel n, for example program 40 = violin.</li>
+</ul>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/midi/">MIDI</a></aside></section><section class=""><h2><small>MIDI</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(7/15)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Channel: why exactly 16?</p><div class="fragment ans">
+<p>The channel number is stored in the <strong>4 low bits</strong> of the status byte, and 4 bits give 2⁴ = <strong>16</strong> combinations. Each channel can play a different instrument at the same time, like 16 musicians sharing one cable. Each device is set to listen to its own channel(s). In General MIDI, <strong>channel 10 is reserved for drums</strong>.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/midi/">MIDI</a></aside></section><section class="dense"><h2><small>MIDI</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(8/15)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">General MIDI (GM) and the 128 instruments</p><div class="fragment ans">
+<p>The <strong>General MIDI</strong> standard (1991) fixed <strong>which number means which instrument</strong>, so that program 0 is a piano on <strong>every</strong> GM device. Without it, a song written for a piano might play as a trumpet on another maker's keyboard. The 128 programs are grouped in families of 8 (pianos, organs, guitars, strings, brass and so on), ending with sound effects such as the <strong>telephone ring (124)</strong> and the <strong>helicopter (125)</strong>. Some books number them 1–128 instead of 0–127.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/midi/">MIDI</a></aside></section><section class=""><h2><small>MIDI</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(9/15)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Tempo, BPM and quarter note</p><div class="fragment ans">
+<p><strong>Tempo</strong> is the speed of the music, measured in <strong>beats per minute (BPM)</strong>. The <strong>beat</strong> is usually a <strong>quarter note</strong> (crotchet). At 120 BPM there are 2 beats per second, and the <strong>MIDI clock</strong> sends 24 × 2 = <strong>48 clock messages per second</strong>. If the tempo changes, the clocks speed up or slow down with it, so MIDI clock is <strong>relative</strong> timing.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/midi/">MIDI</a></aside></section><section class=""><h2><small>MIDI</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(10/15)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Synchronisation: master and slave</p><div class="fragment ans">
+<p>When several devices must play together, one is the <strong>master</strong> (it sends the timing) and the others are <strong>slaves</strong> (they follow it). MIDI clock and SMPTE timecode are two ways for the master to tell slaves "where we are" and "how fast to go".</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/midi/">MIDI</a></aside></section><section class=""><h2><small>MIDI</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(11/15)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Frame and frame rate (fps)</p><div class="fragment ans">
+<p>Video is a fast sequence of still pictures called <strong>frames</strong>. The <strong>frame rate</strong> is how many are shown per second, in <strong>frames per second (fps)</strong>. SMPTE timecode gives <strong>every frame</strong> its own address, HH:MM:SS:FF, so a sound effect can be placed on exactly the frame where a door slams. At 25 fps one frame lasts 1/25 s = <strong>40 ms</strong>.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/midi/">MIDI</a></aside></section><section class=""><h2><small>MIDI</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(12/15)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">PAL and NTSC</p><div class="fragment ans">
+<p>These are old <strong>analog colour TV systems</strong>. <strong>PAL</strong> (Phase Alternating Line) uses <strong>25 fps</strong> and was used in Nepal, India, most of Asia and Europe. <strong>NTSC</strong> (National Television System Committee) uses <strong>29.97 fps</strong> and was used in the USA and Japan. Their frame rates are still common in digital video today.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/midi/">MIDI</a></aside></section><section class="dense"><h2><small>MIDI</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(13/15)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Drop-frame timecode (why 29.97 is awkward)</p><div class="fragment ans">
+<p>NTSC runs at 29.97 fps, but timecode counts as if there were 30 frames per second. After one hour of real time the timecode is about <strong>3.6 seconds behind</strong> the clock. <strong>Drop-frame timecode</strong> fixes this by <strong>skipping the frame numbers</strong> :00 and :01 at the start of every minute, except every tenth minute. No picture is thrown away, only numbers. Drop-frame is written with a semicolon, for example 01:00:00;00. See it happen in the SMPTE simulation above.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/midi/">MIDI</a></aside></section><section class="dense"><h2><small>MIDI</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(14/15)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Bandwidth</p><div class="fragment ans">
+<p><strong>Bandwidth</strong> here means <strong>how much data per second a connection can carry</strong>. A MIDI cable (31,250 bit/s) is fine for notes and clock ticks but too slow for SMPTE's continuous, frame-by-frame time stamps plus everything else. That is why the course says SMPTE "requires more bandwidth than a MIDI connection can support". (MIDI does have a compact form called <strong>MIDI Time Code (MTC)</strong> that carries SMPTE time in small pieces.)</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/midi/">MIDI</a></aside></section><section class="xdense"><h2><small>MIDI</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(15/15)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Player, sequencer, DAW and driver</p><div class="fragment ans">
+<ul>
+<li>A <strong>MIDI player</strong> only plays MIDI files.</li>
+<li>A <strong>sequencer</strong> <strong>records</strong> MIDI messages from a keyboard, lets you <strong>edit</strong> them (fix a wrong note, change the instrument, quantize the timing) and plays them back.</li>
+<li>A <strong>DAW</strong> (Digital Audio Workstation, such as FL Studio, Cubase or GarageBand) combines a sequencer with audio recording and mixing.</li>
+<li>A <strong>driver</strong> is the small piece of software that lets the operating system talk to the MIDI hardware.</li>
+</ul>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/midi/">MIDI</a></aside></section><section class="xdense"><h2><small>MIDI</small>Checkpoint <span style="opacity:.55;font-size:.6em">(1/2)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Name the two components of a MIDI interface.</p><div class="fragment ans">
 <p>The <strong>hardware</strong> (port, cable and electrical signalling) and the <strong>data format</strong> (messages that encode score start/end, frequency, loudness and instrument).</p>
 </div></div><div class="chk"><div class="lab">Check yourself</div><p class="q">How many channels and instruments does the MIDI standard define?</p><div class="fragment ans">
 <p><strong>16 channels</strong> and <strong>128 instruments</strong> (identified by number, including noise effects).</p>
@@ -3061,7 +3318,7 @@ L 613.479687 224.372187
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-07T15:07:40.777202</dc:date>
+    <dc:date>2026-12-07T16:22:04.145126</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -3250,7 +3507,47 @@ z
 <td>Hard to make <strong>natural-sounding</strong></td>
 </tr>
 </tbody>
-</table><aside class="notes">Source note: <a href="../../unit-02/speech-generation/">Speech Generation</a></aside></section><section class="dense"><h2><small>Speech Generation</small>Speech synthesis: the two-step process <span style="opacity:.55;font-size:.6em">(1/2)</span></h2><p><strong>Speech synthesis</strong> transforms an <strong>existing text into an acoustic signal</strong>. A typical diagram shows the flow: <em>Text → Transcription (with a Dictionary) → Sound script → Synthesis (with Sound transfer) → Speech</em>.</p><div class="diagram"><div class="callout tip"><div class="ct">Diagram reference</div><p>See the companion SVG diagram in the topic notes.</p></div></div><aside class="notes">Source note: <a href="../../unit-02/speech-generation/">Speech Generation</a></aside></section><section class=""><h2><small>Speech Generation</small>Speech synthesis: the two-step process <span style="opacity:.55;font-size:.6em">(2/2)</span></h2><p><strong>Step 1: Transcription.</strong> The text is translated into a <strong>sound script</strong> using a <strong>dictionary</strong>. If the user notices a deficiency in the transcription, they can improve the pronunciation manually.</p><p><strong>Step 2: Synthesis.</strong> The sound script is translated into a <strong>speech signal</strong>. Time-dependent or frequency-dependent concatenation can follow.</p><aside class="notes">Source note: <a href="../../unit-02/speech-generation/">Speech Generation</a></aside></section><section class=""><h2><small>Speech Generation</small>Checkpoint <span style="opacity:.55;font-size:.6em">(1/3)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Differentiate a phone and a morph.</p><div class="fragment ans">
+</table><aside class="notes">Source note: <a href="../../unit-02/speech-generation/">Speech Generation</a></aside></section><section class="dense"><h2><small>Speech Generation</small>Speech synthesis: the two-step process <span style="opacity:.55;font-size:.6em">(1/2)</span></h2><p><strong>Speech synthesis</strong> transforms an <strong>existing text into an acoustic signal</strong>. A typical diagram shows the flow: <em>Text → Transcription (with a Dictionary) → Sound script → Synthesis (with Sound transfer) → Speech</em>.</p><div class="diagram"><div class="callout tip"><div class="ct">Diagram reference</div><p>See the companion SVG diagram in the topic notes.</p></div></div><aside class="notes">Source note: <a href="../../unit-02/speech-generation/">Speech Generation</a></aside></section><section class=""><h2><small>Speech Generation</small>Speech synthesis: the two-step process <span style="opacity:.55;font-size:.6em">(2/2)</span></h2><p><strong>Step 1: Transcription.</strong> The text is translated into a <strong>sound script</strong> using a <strong>dictionary</strong>. If the user notices a deficiency in the transcription, they can improve the pronunciation manually.</p><p><strong>Step 2: Synthesis.</strong> The sound script is translated into a <strong>speech signal</strong>. Time-dependent or frequency-dependent concatenation can follow.</p><aside class="notes">Source note: <a href="../../unit-02/speech-generation/">Speech Generation</a></aside></section><section class="xdense"><h2><small>Speech Generation</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(1/13)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">How we produce speech: lungs, vocal cords and vocal tract</p><div class="fragment ans">
+<ol>
+<li>The <strong>lungs</strong> push air upward.</li>
+<li>In the throat, the air passes the <strong>vocal cords</strong> (vocal folds). For <strong>voiced</strong> sounds they vibrate about 100–300 times per second, chopping the airflow into puffs. This makes a buzzing <strong>source</strong> sound with a pitch.</li>
+<li>The sound then passes through the <strong>vocal tract</strong>: the throat, mouth and nose. Its shape, controlled by the tongue, jaw and lips, strengthens some frequencies and weakens others, like the body of a guitar.</li>
+</ol>
+<p>This is the <strong>source–filter model</strong>: source (vocal cords, or turbulent air for unvoiced sounds) + filter (vocal tract) = speech.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/speech-generation/">Speech Generation</a></aside></section><section class=""><h2><small>Speech Generation</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(2/13)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Spectrum and spectral component</p><div class="fragment ans">
+<p>A <strong>spectrum</strong> shows <strong>how much energy a sound has at each frequency</strong>, like a bar chart with frequency on the x-axis. Each frequency present in the sound is a <strong>spectral component</strong>. A voiced sound has components at f₀, 2f₀, 3f₀ and so on. The <strong>lowest</strong> of these is the <strong>fundamental frequency</strong> f₀, which we hear as the voice's pitch.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/speech-generation/">Speech Generation</a></aside></section><section class="dense"><h2><small>Speech Generation</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(3/13)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Pitch versus fundamental frequency</p><div class="fragment ans">
+<p><strong>Fundamental frequency (f₀)</strong> is physical and measured in Hz. Typical values are about <strong>85–180 Hz</strong> for men, <strong>165–255 Hz</strong> for women and <strong>250–400 Hz</strong> for children. <strong>Pitch</strong> is our <strong>perception</strong> of it. Pitch is not proportional to frequency: an octave (doubling f₀) always sounds like the same step, whether 100 → 200 Hz or 200 → 400 Hz. That is what "subjective" means in the notes.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/speech-generation/">Speech Generation</a></aside></section><section class="xdense"><h2><small>Speech Generation</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(4/13)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Phone, phoneme and allophone</p><div class="fragment ans">
+<ul>
+<li>A <strong>phone</strong> is an actual <strong>speech sound</strong> as it is spoken.</li>
+<li>A <strong>phoneme</strong> is the abstract unit a language uses to <strong>tell words apart</strong>. In English, /m/ and /b/ are different phonemes because <em>mat</em> and <em>bat</em> mean different things. (The course text calls this unit a "phone"; most linguistics books call it a phoneme.)</li>
+<li><strong>Allophones</strong> are <strong>different pronunciations of the same phoneme</strong> that do not change the meaning. The <em>p</em> in <em>pit</em> has a puff of air ([pʰ]) while the <em>p</em> in <em>spit</em> does not, but English speakers hear both as "p". In Nepali, however, प and फ are <strong>different</strong> phonemes: <em>pal</em> (पल, moment) and <em>phal</em> (फल, fruit) mean different things.</li>
+</ul>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/speech-generation/">Speech Generation</a></aside></section><section class=""><h2><small>Speech Generation</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(5/13)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Morph and morpheme</p><div class="fragment ans">
+<p>A <strong>morph</strong> is the smallest piece of speech that <strong>carries meaning by itself</strong>. <em>Re-consider-ation</em> contains three: <em>re-</em> ("again"), <em>consider</em> and <em>-ation</em> ("the act of"). In Nepali, <em>केटा-हरू</em> ("boys") has <em>केटा</em> (boy) + <em>हरू</em> (plural marker). A <strong>phone carries sound</strong>; a <strong>morph carries meaning</strong>.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/speech-generation/">Speech Generation</a></aside></section><section class="dense"><h2><small>Speech Generation</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(6/13)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Voiced and unvoiced sounds (and why voiced depends on the speaker)</p><div class="fragment ans">
+<p><strong>Voiced</strong> sounds (all vowels, m, n, l, b, d, z) use the vibration of the vocal cords. Everyone's vocal cords and vocal tract are a different size, so voiced sounds carry the speaker's pitch and timbre: they <strong>depend strongly on the speaker</strong>. <strong>Unvoiced</strong> sounds (s, f, p, t, k) are made only by turbulent air with the vocal cords open, so they sound <strong>much the same from everyone</strong>. See the alphabet table on the <a href="sound-basics.md#are-all-consonants-non-periodic-no">Basic Sound Concepts</a> page.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/speech-generation/">Speech Generation</a></aside></section><section class="dense"><h2><small>Speech Generation</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(7/13)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Diphone, with the crumb example</p><div class="fragment ans">
+<p>A <strong>diphone</strong> is the piece of speech from the <strong>middle of one phone to the middle of the next</strong>. It contains the <strong>transition</strong> between two sounds, which is the hardest part to join naturally. <em>Crumb</em> /krʌm/ is built from the diphones /-k/, /kr/, /rʌ/, /ʌm/, /m-/ (the "-" marks silence). Since the cuts fall in the stable middles of sounds, the joins are smooth. A language with about 40 phones needs about 40 × 40 = <strong>1,600 diphones</strong>.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/speech-generation/">Speech Generation</a></aside></section><section class=""><h2><small>Speech Generation</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(8/13)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Syllable</p><div class="fragment ans">
+<p>A <strong>syllable</strong> is a unit of speech organised around <strong>one vowel sound</strong>, usually with consonants before or after it. <em>Na-ma-ste</em> has three syllables; <em>Kath-man-du</em> has three. Using syllables as building blocks means fewer joins, but there are thousands of different syllables to record.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/speech-generation/">Speech Generation</a></aside></section><section class="dense"><h2><small>Speech Generation</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(9/13)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">The transition problem (coarticulation)</p><div class="fragment ans">
+<p>When we speak, we do not say sounds one by one. Our mouth is <strong>already moving towards the next sound</strong> while finishing the current one, so the <em>k</em> in <em>key</em> is made differently from the <em>k</em> in <em>coo</em>. This overlap is called <strong>coarticulation</strong>. If a machine simply glues recorded single phones together, these natural transitions are missing and the result sounds robotic. That is the <strong>transition problem</strong>, and it is why diphones, syllables and words sound more natural than phones.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/speech-generation/">Speech Generation</a></aside></section><section class="xdense"><h2><small>Speech Generation</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(10/13)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Formant and vocal tract resonance</p><div class="fragment ans">
+<p>The vocal tract is a tube, and like any tube (a bottle you blow over, or a flute) it <strong>resonates</strong> at certain frequencies. These resonances appear in the spectrum as <strong>peaks</strong>, called <strong>formants</strong>: F1, F2, F3 and so on.</p>
+<ul>
+<li><strong>F1</strong> depends mainly on how <strong>open</strong> the mouth is (low tongue → high F1).</li>
+<li><strong>F2</strong> depends on whether the tongue is at the <strong>front or back</strong> of the mouth.</li>
+</ul>
+<p>Each vowel has its own F1–F2 pair: इ (i) ≈ 270 / 2,290 Hz and आ (a) ≈ 730 / 1,090 Hz. Changing the formants changes the vowel; changing the pitch does not. Try it in the formant synthesiser above.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/speech-generation/">Speech Generation</a></aside></section><section class=""><h2><small>Speech Generation</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(11/13)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Text-to-speech (TTS)</p><div class="fragment ans">
+<p><strong>TTS</strong> is any system that reads text aloud: Google Maps directions, screen readers for blind users, railway and airport announcements. Modern TTS is very natural, but it still follows the same two steps: <strong>text → sound script → sound</strong>.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/speech-generation/">Speech Generation</a></aside></section><section class="dense"><h2><small>Speech Generation</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(12/13)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Transcription, dictionary and sound script</p><div class="fragment ans">
+<p><strong>Transcription</strong> converts written letters into <strong>pronunciation symbols</strong> (the <strong>sound script</strong>), because spelling does not always tell you the sound. English <em>though</em>, <em>through</em> and <em>tough</em> all end in "-ough" but sound different. The system first looks each word up in a pronunciation <strong>dictionary</strong>. Unknown words (names like <em>Dhangadhi</em>) are handled by <strong>letter-to-sound rules</strong>. The sound script also marks <strong>stress</strong> and <strong>intonation</strong>.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/speech-generation/">Speech Generation</a></aside></section><section class=""><h2><small>Speech Generation</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(13/13)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Prosody: intonation, stress and rhythm</p><div class="fragment ans">
+<p><strong>Prosody</strong> is the "music" of speech: <strong>intonation</strong> (pitch rising or falling), <strong>stress</strong> (which syllable is stronger) and <strong>rhythm</strong> (timing). "Namaste." with falling pitch is a greeting; "Namaste?" with rising pitch is a question. Natural-sounding synthesis must get prosody right, not just the individual sounds.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/speech-generation/">Speech Generation</a></aside></section><section class=""><h2><small>Speech Generation</small>Checkpoint <span style="opacity:.55;font-size:.6em">(1/3)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Differentiate a phone and a morph.</p><div class="fragment ans">
 <p>A <strong>phone</strong> is the smallest unit of speech <strong>sound</strong> that distinguishes one word from another (the <em>m</em> of <em>mat</em>). A <strong>morph</strong> is the smallest unit that <strong>carries meaning</strong> (<em>consider</em>).</p>
 </div></div><aside class="notes">Source note: <a href="../../unit-02/speech-generation/">Speech Generation</a></aside></section><section class=""><h2><small>Speech Generation</small>Checkpoint <span style="opacity:.55;font-size:.6em">(2/3)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">What are formants, and which generation method uses them?</p><div class="fragment ans">
 <p><strong>Formants are frequency maxima in the spectrum of the speech signal.</strong> <strong>Frequency-dependent sound concatenation (formant synthesis)</strong> uses mathematical models of the vocal tract to control them.</p>
@@ -3261,7 +3558,7 @@ z
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-07T15:07:44.313033</dc:date>
+    <dc:date>2026-12-07T16:22:05.644849</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -5283,7 +5580,34 @@ L 507.96 219.702281
 </tbody>
 </table><p>The output of the last stage is <strong>understood speech</strong>. In the usual diagram each stage can feed back to the previous one.</p><aside class="notes">Source note: <a href="../../unit-02/speech-analysis/">Speech Analysis</a></aside></section><section class=""><h2><small>Speech recognition</small>The recognition steps (Figure 3-14) <span style="opacity:.55;font-size:.6em">(2/2)</span></h2><div class="callout exam"><div class="ct">Exam tip</div>
 <p>"Explain speech recognition" is a likely long question. Give the <strong>definition</strong>, the <strong>four contexts</strong>, and the <strong>three-stage diagram</strong> (acoustic/phonetic → syntactical → semantic), each labelled with its knowledge source.</p>
-</div><aside class="notes">Source note: <a href="../../unit-02/speech-analysis/">Speech Analysis</a></aside></section><section class="xdense"><h2><small>Speech Analysis</small>Checkpoint <span style="opacity:.55;font-size:.6em">(1/2)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">What is an acoustic fingerprint?</p><div class="fragment ans">
+</div><aside class="notes">Source note: <a href="../../unit-02/speech-analysis/">Speech Analysis</a></aside></section><section class="xdense"><h2><small>Speech Analysis</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(1/9)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Speaker identification versus speaker verification</p><div class="fragment ans">
+<ul>
+<li><strong>Identification</strong> answers "<strong>who</strong> is this, out of many people?" The system compares the voice with <strong>every</strong> stored voice and picks the closest (a 1-to-many search). Example: police matching a recorded phone call against a list of suspects.</li>
+<li><strong>Verification</strong> answers "<strong>is</strong> this person who they <strong>claim</strong> to be?" The system compares the voice with <strong>one</strong> stored voice and says yes or no (a 1-to-1 check). Example: a bank's phone service checking your voice before unlocking your account.</li>
+</ul>
+<p>Verification is easier and more accurate, because there is only one comparison.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/speech-analysis/">Speech Analysis</a></aside></section><section class="dense"><h2><small>Speech Analysis</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(2/9)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Acoustic fingerprint (voiceprint)</p><div class="fragment ans">
+<p>Just as a finger leaves a unique print, a voice has features shaped by the size of the person's vocal cords and vocal tract and by their speaking habits: average pitch, formant positions, spectrum shape and speaking speed. An <strong>acoustic fingerprint</strong> or <strong>voiceprint</strong> is a stored set of these features, recorded when the person <strong>enrols</strong> by speaking a sample sentence (the "speech probe"). Later voices are compared against it.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/speech-analysis/">Speech Analysis</a></aside></section><section class=""><h2><small>Speech Analysis</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(3/9)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Recognition versus understanding</p><div class="fragment ans">
+<p><strong>Recognition</strong> turns sound into <strong>words</strong> ("turn on the light"). <strong>Understanding</strong> works out the <strong>meaning</strong> and the intention: <em>which</em> light, and that it is a command. A system can recognise every word correctly and still misunderstand. "I saw her duck" has two meanings, and only the context tells which.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/speech-analysis/">Speech Analysis</a></aside></section><section class=""><h2><small>Speech Analysis</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(4/9)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Speaker-dependent versus speaker-independent</p><div class="fragment ans">
+<p>A <strong>speaker-dependent</strong> system is <strong>trained on one person's voice</strong> and works best for that person (older dictation software). A <strong>speaker-independent</strong> system is trained on <strong>thousands of voices</strong> and works for anyone without training (Google Assistant, Siri). Independent systems are harder to build because accents, ages and voices vary so much.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/speech-analysis/">Speech Analysis</a></aside></section><section class=""><h2><small>Speech Analysis</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(5/9)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Discrete words versus continuous speech</p><div class="fragment ans">
+<p><strong>Discrete</strong> (isolated-word) recognition needs a <strong>short pause after each word</strong>, as in an old phone menu: "Say one, two or three." <strong>Continuous</strong> recognition handles natural, flowing speech, where words run into each other with no pauses. Finding where one word ends and the next begins is one of the hardest parts of recognition.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/speech-analysis/">Speech Analysis</a></aside></section><section class="dense"><h2><small>Speech Analysis</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(6/9)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Vocabulary size and environment</p><div class="fragment ans">
+<p>A <strong>small vocabulary</strong> (digits, yes/no, a few commands) is easy and very accurate. A <strong>large vocabulary</strong> (tens of thousands of words, as in dictation) has many similar-sounding words to confuse. A <strong>noisy environment</strong> (traffic, a crowded bus, a fan) adds sounds that hide parts of the speech, so a system that works well in a quiet room may fail on a street in Kathmandu.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/speech-analysis/">Speech Analysis</a></aside></section><section class="dense"><h2><small>Speech Analysis</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(7/9)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Feature extraction (property extraction)</p><div class="fragment ans">
+<p>Raw audio has thousands of numbers per second, far too many to compare directly. <strong>Feature extraction</strong> reduces each short slice of audio (about 10–25 ms) to a <strong>few numbers</strong> that describe it well: its energy, pitch, whether it is voiced, and its spectrum shape (modern systems use features called MFCCs). This is the meaning of "<strong>extract characteristics to reduce data</strong>". See these features live in the speech analyser above.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/speech-analysis/">Speech Analysis</a></aside></section><section class="dense"><h2><small>Speech Analysis</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(8/9)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Pattern recognition, reference storage and training</p><div class="fragment ans">
+<p><strong>Pattern recognition</strong> compares the extracted features with <strong>stored reference patterns</strong> and <strong>decides</strong> which one matches best. The <strong>reference storage</strong> holds the patterns learned earlier, during <strong>training</strong>, when the system processed many examples of each word or sound. Modern systems use statistical models and neural networks, but the principle is the same: compare with what was learned, then decide.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/speech-analysis/">Speech Analysis</a></aside></section><section class="xdense"><h2><small>Speech Analysis</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(9/9)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Phonetic, syntactic and semantic analysis</p><div class="fragment ans">
+<ul>
+<li><strong>Acoustic and phonetic analysis</strong> turns sounds into likely <strong>phones and words</strong>, using sound patterns and word models.</li>
+<li><strong>Syntactical analysis</strong> checks the words against <strong>grammar</strong> (syntax). "Please call me" is likely; "please me call" is not. This helps choose between similar-sounding words.</li>
+<li><strong>Semantic analysis</strong> checks the <strong>meaning</strong> (semantics). "I scream" versus "ice cream" sound the same; only meaning in context decides.</li>
+</ul>
+<p>Each stage can send feedback to the previous one to correct its guesses.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/speech-analysis/">Speech Analysis</a></aside></section><section class="xdense"><h2><small>Speech Analysis</small>Checkpoint <span style="opacity:.55;font-size:.6em">(1/2)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">What is an acoustic fingerprint?</p><div class="fragment ans">
 <p>A <strong>digitally stored speech probe</strong> of a person (for example a certain statement), used to <strong>identify or verify</strong> who is speaking.</p>
 </div></div><div class="chk"><div class="lab">Check yourself</div><p class="q">State the three questions of speech analysis.</p><div class="fragment ans">
 <p><strong>Who</strong> is speaking (identification and verification), <strong>what</strong> was said (recognition and understanding) and <strong>how</strong> it was said (for example angry or calm).</p>
@@ -5342,7 +5666,31 @@ L 507.96 219.702281
 </tbody>
 </table><div class="callout exam"><div class="ct">Exam tip</div>
 <p>A clean three-row table like this earns full marks for "Explain the principles of speech transmission". Put one example in each row: <strong>PCM</strong> (digitising the waveform), <strong>silence suppression</strong> (source encoding), <strong>recognise-then-synthesise</strong> (only characteristics sent).</p>
-</div><aside class="notes">Source note: <a href="../../unit-02/speech-transmission/">Speech Transmission</a></aside></section><section class="xdense"><h2><small>Speech Transmission</small>Checkpoint <span style="opacity:.55;font-size:.6em">(1/2)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">What does PCM prioritise and what does it ignore?</p><div class="fragment ans">
+</div><aside class="notes">Source note: <a href="../../unit-02/speech-transmission/">Speech Transmission</a></aside></section><section class=""><h2><small>Speech Transmission</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(1/9)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Encoding and data rate</p><div class="fragment ans">
+<p><strong>Encoding</strong> means turning the speech signal into bits for sending. The <strong>data rate</strong> (bit rate) is the number of bits sent <strong>per second</strong>, in bit/s, kbit/s or Mbit/s. A lower data rate means cheaper calls, more calls on the same line, and speech that works even on a weak mobile signal in the hills.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/speech-transmission/">Speech Transmission</a></aside></section><section class=""><h2><small>Speech Transmission</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(2/9)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Signal-form (waveform) encoding</p><div class="fragment ans">
+<p><strong>Signal-form encoding</strong> tries to rebuild the <strong>exact shape of the waveform</strong> at the receiver, without knowing or caring that it is speech. It would work just as well for music or a fax tone. It is simple and accurate, but it needs a high data rate.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/speech-transmission/">Speech Transmission</a></aside></section><section class="xdense"><h2><small>Speech Transmission</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(3/9)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">PCM in three steps, and why telephones use 64 kbit/s</p><div class="fragment ans">
+<p><strong>Pulse Code Modulation (PCM)</strong> is the basic signal-form method:</p>
+<ol>
+<li><strong>Sample:</strong> measure the wave 8,000 times per second. Telephone speech is limited to 300–3,400 Hz, and Nyquist needs more than 2 × 3,400 Hz.</li>
+<li><strong>Quantize:</strong> round each sample to one of 256 levels (8 bits).</li>
+<li><strong>Code:</strong> send each level as an 8-bit binary number (the "pulse code").</li>
+</ol>
+<p>8,000 samples/s × 8 bits = <strong>64,000 bit/s = 64 kbit/s</strong>, the standard digital telephone channel (ITU G.711). G.711 uses a <strong>non-uniform</strong> (μ-law or A-law) quantizer with small steps for quiet sounds, so soft speech stays clear with only 8 bits.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/speech-transmission/">Speech Transmission</a></aside></section><section class=""><h2><small>Speech Transmission</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(4/9)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Source encoding</p><div class="fragment ans">
+<p><strong>Source encoding</strong> uses knowledge about the <strong>source</strong> of the signal, here the human voice, to send <strong>less data</strong>. Speech has predictable properties: it contains pauses, it changes slowly (about every 20 ms), and it is made by a source and a filter. A source coder sends only what is needed to rebuild something that <strong>sounds</strong> the same, not an identical waveform.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/speech-transmission/">Speech Transmission</a></aside></section><section class="dense"><h2><small>Speech Transmission</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(5/9)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Silence suppression (voice activity detection)</p><div class="fragment ans">
+<p>In a normal conversation each person talks less than half the time; the rest is silence and listening. <strong>Silence suppression</strong> detects the pauses (<strong>voice activity detection</strong>, VAD) and <strong>sends nothing</strong> during them. The receiver fills the gap with faint <strong>comfort noise</strong>, so the line does not sound dead. This can save more than 50% of the data, and mobile networks and WhatsApp-style voice calls use it.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/speech-transmission/">Speech Transmission</a></aside></section><section class=""><h2><small>Speech Transmission</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(6/9)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Parametric system</p><div class="fragment ans">
+<p>A <strong>parametric</strong> system does not send waveform samples. It sends a few <strong>parameters</strong> (numbers) that describe the speech, such as the loudness in each frequency band, the pitch, and whether the sound is voiced. The receiver uses them to <strong>re-synthesise</strong> the speech. Because it sends descriptions instead of samples, the data rate is very low.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/speech-transmission/">Speech Transmission</a></aside></section><section class="xdense"><h2><small>Speech Transmission</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(7/9)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Vocoder and channel vocoder</p><div class="fragment ans">
+<p>A <strong>vocoder</strong> (<strong>voice coder</strong>) is a parametric coder for speech. A <strong>channel vocoder</strong> splits the speech into many <strong>frequency bands</strong> (channels) with a bank of filters, measures how loud each band is every 10–20 ms, and sends those levels plus the pitch and a voiced/unvoiced flag. The receiver passes a buzz (for voiced sounds) or a hiss (for unvoiced sounds) through the same filters, set to the received levels. The result sounds robotic but intelligible, at only <strong>about 2–3 kbit/s</strong>, more than 20 times less than PCM. The robotic "vocoder voice" in some songs comes from this same technique. Listen to it in the transmission simulation above.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/speech-transmission/">Speech Transmission</a></aside></section><section class="dense"><h2><small>Speech Transmission</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(8/9)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">Recognition/synthesis: the lowest data rate</p><div class="fragment ans">
+<p>Here the sender <strong>recognises the words</strong> and sends only the <strong>text</strong> (or phone symbols). The receiver uses <strong>speech synthesis</strong> to say them again. A sentence of 10 words is about 60 characters, only a few hundred bits, so the data rate can fall to <strong>tens of bits per second</strong>. The cost: recognition errors change the message, and the speaker's own <strong>voice, emotion and identity are lost</strong>, because the receiver speaks with its own voice.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/speech-transmission/">Speech Transmission</a></aside></section><section class=""><h2><small>Speech Transmission</small>Key terms explained in detail <span style="opacity:.55;font-size:.6em">(9/9)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">The trade-off in one line</p><div class="fragment ans">
+<p>Moving from PCM → source coding → recognition/synthesis gives a <strong>lower data rate</strong>, but needs <strong>more knowledge about speech</strong> at both ends and loses <strong>more naturalness</strong>. PCM sends everything; recognition/synthesis sends only the words.</p>
+</div></div><aside class="notes">Source note: <a href="../../unit-02/speech-transmission/">Speech Transmission</a></aside></section><section class="xdense"><h2><small>Speech Transmission</small>Checkpoint <span style="opacity:.55;font-size:.6em">(1/2)</span></h2><div class="chk"><div class="lab">Check yourself</div><p class="q">What does PCM prioritise and what does it ignore?</p><div class="fragment ans">
 <p>It prioritises an <strong>accurate representation of the audio signal</strong> over data reduction, and it <strong>ignores speech-specific properties</strong> (it is signal-form encoding).</p>
 </div></div><div class="chk"><div class="lab">Check yourself</div><p class="q">Give one example of source encoding.</p><div class="fragment ans">
 <p><strong>Suppression of silence</strong> in speech sequences, or a <strong>channel vocoder</strong> (a parametric system).</p>
@@ -5353,7 +5701,7 @@ L 507.96 219.702281
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-07T15:07:40.896321</dc:date>
+    <dc:date>2026-12-07T16:22:04.195913</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -5692,7 +6040,7 @@ L 710.68375 205.344
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-07T15:07:44.249626</dc:date>
+    <dc:date>2026-12-07T16:22:05.570138</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -6217,7 +6565,7 @@ L 333.580625 220.725188
 </tr>
 </tbody>
 </table><aside class="notes">Source note: <a href="../../unit-02/sound-lab/">Sound lab (simulations)</a></aside></section></section>
-<section data-topic="Exam recap"><section><h2><small>Revision</small>Exam focus recap (1/2)</h2><div class="callout exam"><div class="ct">Exam tip</div><div class="callout exam"><div class="ct">Exam tip</div><div class="callout exam"><div class="ct">Exam tip</div><div class="callout exam"><div class="ct">Nyquist sampling theorem</div><div class="callout exam"><div class="ct">Exam tip</div></section><section><h2><small>Revision</small>Exam focus recap (2/2)</h2><div class="callout exam"><div class="ct">Samples versus instructions</div><div class="callout exam"><div class="ct">Exam tip</div><div class="callout exam"><div class="ct">Exam tip</div><div class="callout exam"><div class="ct">Exam tip</div></section></section>
+<section data-topic="Exam recap"><section><h2><small>Revision</small>Exam focus recap (1/2)</h2><div class="callout exam"><div class="ct">Exam tip</div><div class="callout exam"><div class="ct">Exam tip</div><div class="callout exam"><div class="ct">Exam tip</div><div class="callout exam"><div class="ct">Exam tip</div><div class="callout exam"><div class="ct">Nyquist sampling theorem</div></section><section><h2><small>Revision</small>Exam focus recap (2/2)</h2><div class="callout exam"><div class="ct">Exam tip</div><div class="callout exam"><div class="ct">Samples versus instructions</div><div class="callout exam"><div class="ct">Exam tip</div><div class="callout exam"><div class="ct">Exam tip</div><div class="callout exam"><div class="ct">Exam tip</div></section></section>
 <section data-topic="Sources"><section><h2><small>Go deeper</small>Sources and further reading</h2><ul class="small"><li>Steinmetz and Nahrstedt, <em>Multimedia Fundamentals Vol. 1</em>, chapter on sound and audio.</li><li>H. Nyquist, 'Certain topics in telegraph transmission theory', 1928; C. E. Shannon, 'Communication in the presence of noise', 1949.</li><li>MIDI Manufacturers Association, <em>MIDI 1.0 Detailed Specification</em>. ITU-T G.711 (PCM, μ-law / A-law).</li></ul><div class="callout"><div class="ct">About the figures</div><p>Charts and diagrams in this deck were drawn for this course from standard formulas, specifications and textbook knowledge. They are original drawings, not copies of figures from any publication.</p></div></section></section>
 <section data-topic="Quick check"><section><div class="sec"><div class="no">?</div><h2>Quick check</h2><div class="lead">Try each question before revealing the answer.</div></div></section><section><h2><small>Quick check 1 / 6</small>14. The human audible range is</h2><ul class="opts"><li>A. 0 to 20 Hz</li><li>B. 20 Hz to 20 kHz</li><li>C. 20 kHz to 1 GHz</li><li>D. 1 GHz to 10 THz</li></ul><div class="fragment ans"><strong>Answer: B.</strong> A is infrasound, C ultrasound, D hypersound.</div></section><section><h2><small>Quick check 2 / 6</small>15. A CD sampling rate of 44,100 Hz can represent frequencies up to</h2><ul class="opts"><li>A. 44,100 Hz</li><li>B. 22,050 Hz</li><li>C. 88,200 Hz</li><li>D. 16,000 Hz</li></ul><div class="fragment ans"><strong>Answer: B.</strong> By the Nyquist theorem the maximum frequency is half the sampling rate.</div></section><section><h2><small>Quick check 3 / 6</small>16. How many levels does 16-bit quantization give?</h2><ul class="opts"><li>A. 256</li><li>B. 4,096</li><li>C. 65,536</li><li>D. 16</li></ul><div class="fragment ans"><strong>Answer: C.</strong> 2¹⁶ = 65,536. 256 is 8-bit.</div></section><section><h2><small>Quick check 4 / 6</small>17. In the file-size formula S = R × (b/8) × C × D, what does C stand for?</h2><ul class="opts"><li>A. Compression ratio</li><li>B. Number of channels</li><li>C. Clock rate</li><li>D. Codec</li></ul><div class="fragment ans"><strong>Answer: B.</strong> C is the number of channels (1 = mono, 2 = stereo).</div></section><section><h2><small>Quick check 5 / 6</small>18. How many channels does the MIDI standard specify?</h2><ul class="opts"><li>A. 8</li><li>B. 16</li><li>C. 64</li><li>D. 128</li></ul><div class="fragment ans"><strong>Answer: B.</strong> 16 channels. 128 is the number of instruments.</div></section><section><h2><small>Quick check 6 / 6</small>19. SMPTE time code is expressed as</h2><ul class="opts"><li>A. HH:MM:SS:FF</li><li>B. DD:MM:YYYY</li><li>C. kbps:fps</li><li>D. Hz:dB</li></ul><div class="fragment ans"><strong>Answer: A.</strong> Hours, minutes, seconds and frames.</div></section></section>
 <section><div class="title-slide"><div class="kick">End of Unit 2</div><h1>Thank you</h1><p style="color:#aab0d6;max-width:70%">Revise with the topic notes, attempt the practice questions, and use the flashcards on the practice page.</p><div class="by">&copy; 2026 Er. Harish Thagunna. All rights reserved.</div></div></section>

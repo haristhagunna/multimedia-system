@@ -1692,6 +1692,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#key-terms-explained-in-detail" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key terms explained in detail
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#checkpoint" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -6487,6 +6498,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#key-terms-explained-in-detail" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key terms explained in detail
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#checkpoint" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -6515,7 +6537,7 @@
 
 
 <h1 id="midi"><abbr title="Musical Instrument Digital Interface">MIDI</abbr><a class="headerlink" href="#midi" title="Permanent link">&para;</a></h1>
-<p class="page-meta"><span>Unit 2</span><span>Notes</span><span>5 min read</span></p>
+<p class="page-meta"><span>Unit 2</span><span>Notes</span><span>11 min read</span></p>
 <div class="track-slot" data-unit="2" data-page="midi"></div>
 
 <h2 id="why-midi-exists">Why <abbr title="Musical Instrument Digital Interface">MIDI</abbr> exists<a class="headerlink" href="#why-midi-exists" title="Permanent link">&para;</a></h2>
@@ -6726,6 +6748,88 @@
 </tbody>
 </table>
 <p><strong>Configuration:</strong> like audio devices, <abbr title="Musical Instrument Digital Interface">MIDI</abbr> devices <strong>require a driver</strong>. Select and configure the <abbr title="Musical Instrument Digital Interface">MIDI</abbr> device from the <strong>control panel</strong>.</p>
+<h2 id="key-terms-explained-in-detail">Key terms explained in detail<a class="headerlink" href="#key-terms-explained-in-detail" title="Permanent link">&para;</a></h2>
+<details class="note">
+<summary>Symbolic music: a score, not a recording</summary>
+<p>A WAV file is like a <strong>photograph</strong> of the sound. A <abbr title="Musical Instrument Digital Interface">MIDI</abbr> file is like the <strong>sheet music</strong>: "play C4, loudly, on a piano, for half a beat". The receiving device creates the actual sound with its own instruments. The same <abbr title="Musical Instrument Digital Interface">MIDI</abbr> file can sound quite different on a cheap phone and on a professional synthesizer, just as the same song sounds different when two people play it.</p>
+</details>
+<details class="note">
+<summary>Synthesizer, sound module and <abbr title="Musical Instrument Digital Interface">MIDI</abbr> keyboard</summary>
+<ul>
+<li>A <strong>synthesizer</strong> <strong>generates</strong> sound electronically, from oscillators or stored instrument samples.</li>
+<li>A <strong>sound module</strong> is a synthesizer without keys: it only listens to <abbr title="Musical Instrument Digital Interface">MIDI</abbr> messages and plays them.</li>
+<li>A <strong><abbr title="Musical Instrument Digital Interface">MIDI</abbr> keyboard (controller)</strong> often makes <strong>no sound by itself</strong>: it only sends <abbr title="Musical Instrument Digital Interface">MIDI</abbr> messages to a computer or synthesizer when you press its keys.</li>
+</ul>
+</details>
+<details class="note">
+<summary><abbr title="Musical Instrument Digital Interface">MIDI</abbr> port and <abbr title="Musical Instrument Digital Interface">MIDI</abbr> cable</summary>
+<p>Classic <abbr title="Musical Instrument Digital Interface">MIDI</abbr> hardware uses round <strong>5-pin DIN</strong> sockets labelled <strong>IN</strong>, <strong>OUT</strong> and <strong>THRU</strong> (THRU passes a copy onward to chain devices), and sends data at <strong>31,250 bits per second</strong>. That is slow by today's standards but plenty for note messages. Most modern keyboards send the same <abbr title="Musical Instrument Digital Interface">MIDI</abbr> messages over <strong>USB</strong> or Bluetooth.</p>
+</details>
+<details class="note">
+<summary><abbr title="Musical Instrument Digital Interface">MIDI</abbr> message: status byte and data bytes</summary>
+<p>A <abbr title="Musical Instrument Digital Interface">MIDI</abbr> message is a few <strong>bytes</strong>:</p>
+<ul>
+<li>The first is the <strong>status byte</strong>, which starts with bit <strong>1</strong>. Its first 4 bits say <strong>what</strong> to do (for example 1001 = Note On) and its last 4 bits say <strong>which channel</strong> (0000 to 1111 = channels 1 to 16).</li>
+<li>It is followed by one or two <strong>data bytes</strong>, which start with bit <strong>0</strong>, so each holds a value <strong>0 to 127</strong>.</li>
+</ul>
+<p>Example: <strong>90 3C 64</strong> (hex) = Note On, channel 1, note 60 (middle C), velocity 100. You can watch real messages in the keyboard simulation above.</p>
+</details>
+<details class="note">
+<summary>Note number and velocity</summary>
+<ul>
+<li>The <strong>note number</strong> (0–127) says <strong>which key</strong>: 60 is middle C (C4), and each step up is one semitone (61 = C♯4, 69 = A4 = 440 Hz).</li>
+<li><strong>Velocity</strong> (1–127) says <strong>how hard</strong> the key was hit, which usually means how loud the note is. A Note On with velocity 0 is treated as a Note Off.</li>
+</ul>
+</details>
+<details class="note">
+<summary>Note On, Note Off and Program Change</summary>
+<ul>
+<li><strong>Note On</strong> (status 9n) starts a note.</li>
+<li><strong>Note Off</strong> (status 8n) ends it. <abbr title="Musical Instrument Digital Interface">MIDI</abbr> does not store a note's length; the length is simply the time between its On and Off messages.</li>
+<li><strong>Program Change</strong> (status Cn) chooses the <strong>instrument</strong> (program) for channel n, for example program 40 = violin.</li>
+</ul>
+</details>
+<details class="note">
+<summary>Channel: why exactly 16?</summary>
+<p>The channel number is stored in the <strong>4 low bits</strong> of the status byte, and 4 bits give 2⁴ = <strong>16</strong> combinations. Each channel can play a different instrument at the same time, like 16 musicians sharing one cable. Each device is set to listen to its own channel(s). In General <abbr title="Musical Instrument Digital Interface">MIDI</abbr>, <strong>channel 10 is reserved for drums</strong>.</p>
+</details>
+<details class="note">
+<summary>General <abbr title="Musical Instrument Digital Interface">MIDI</abbr> (GM) and the 128 instruments</summary>
+<p>The <strong>General <abbr title="Musical Instrument Digital Interface">MIDI</abbr></strong> standard (1991) fixed <strong>which number means which instrument</strong>, so that program 0 is a piano on <strong>every</strong> GM device. Without it, a song written for a piano might play as a trumpet on another maker's keyboard. The 128 programs are grouped in families of 8 (pianos, organs, guitars, strings, brass and so on), ending with sound effects such as the <strong>telephone ring (124)</strong> and the <strong>helicopter (125)</strong>. Some books number them 1–128 instead of 0–127.</p>
+</details>
+<details class="note">
+<summary>Tempo, BPM and quarter note</summary>
+<p><strong>Tempo</strong> is the speed of the music, measured in <strong>beats per minute (BPM)</strong>. The <strong>beat</strong> is usually a <strong>quarter note</strong> (crotchet). At 120 BPM there are 2 beats per second, and the <strong><abbr title="Musical Instrument Digital Interface">MIDI</abbr> clock</strong> sends 24 × 2 = <strong>48 clock messages per second</strong>. If the tempo changes, the clocks speed up or slow down with it, so <abbr title="Musical Instrument Digital Interface">MIDI</abbr> clock is <strong>relative</strong> timing.</p>
+</details>
+<details class="note">
+<summary>Synchronisation: master and slave</summary>
+<p>When several devices must play together, one is the <strong>master</strong> (it sends the timing) and the others are <strong>slaves</strong> (they follow it). <abbr title="Musical Instrument Digital Interface">MIDI</abbr> clock and <abbr title="Society of Motion Picture and Television Engineers">SMPTE</abbr> timecode are two ways for the master to tell slaves "where we are" and "how fast to go".</p>
+</details>
+<details class="note">
+<summary>Frame and frame rate (fps)</summary>
+<p>Video is a fast sequence of still pictures called <strong>frames</strong>. The <strong>frame rate</strong> is how many are shown per second, in <strong>frames per second (fps)</strong>. <abbr title="Society of Motion Picture and Television Engineers">SMPTE</abbr> timecode gives <strong>every frame</strong> its own address, HH:MM:SS:FF, so a sound effect can be placed on exactly the frame where a door slams. At 25 fps one frame lasts 1/25 s = <strong>40 ms</strong>.</p>
+</details>
+<details class="note">
+<summary><abbr title="Phase Alternating Line">PAL</abbr> and <abbr title="National Television System Committee">NTSC</abbr></summary>
+<p>These are old <strong>analog colour TV systems</strong>. <strong><abbr title="Phase Alternating Line">PAL</abbr></strong> (Phase Alternating Line) uses <strong>25 fps</strong> and was used in Nepal, India, most of Asia and Europe. <strong><abbr title="National Television System Committee">NTSC</abbr></strong> (National Television System Committee) uses <strong>29.97 fps</strong> and was used in the USA and Japan. Their frame rates are still common in digital video today.</p>
+</details>
+<details class="note">
+<summary>Drop-frame timecode (why 29.97 is awkward)</summary>
+<p><abbr title="National Television System Committee">NTSC</abbr> runs at 29.97 fps, but timecode counts as if there were 30 frames per second. After one hour of real time the timecode is about <strong>3.6 seconds behind</strong> the clock. <strong>Drop-frame timecode</strong> fixes this by <strong>skipping the frame numbers</strong> :00 and :01 at the start of every minute, except every tenth minute. No picture is thrown away, only numbers. Drop-frame is written with a semicolon, for example 01:00:00;00. See it happen in the <abbr title="Society of Motion Picture and Television Engineers">SMPTE</abbr> simulation above.</p>
+</details>
+<details class="note">
+<summary>Bandwidth</summary>
+<p><strong>Bandwidth</strong> here means <strong>how much data per second a connection can carry</strong>. A <abbr title="Musical Instrument Digital Interface">MIDI</abbr> cable (31,250 bit/s) is fine for notes and clock ticks but too slow for <abbr title="Society of Motion Picture and Television Engineers">SMPTE</abbr>'s continuous, frame-by-frame time stamps plus everything else. That is why the course says <abbr title="Society of Motion Picture and Television Engineers">SMPTE</abbr> "requires more bandwidth than a <abbr title="Musical Instrument Digital Interface">MIDI</abbr> connection can support". (<abbr title="Musical Instrument Digital Interface">MIDI</abbr> does have a compact form called <strong><abbr title="Musical Instrument Digital Interface">MIDI</abbr> Time Code (MTC)</strong> that carries <abbr title="Society of Motion Picture and Television Engineers">SMPTE</abbr> time in small pieces.)</p>
+</details>
+<details class="note">
+<summary>Player, sequencer, DAW and driver</summary>
+<ul>
+<li>A <strong><abbr title="Musical Instrument Digital Interface">MIDI</abbr> player</strong> only plays <abbr title="Musical Instrument Digital Interface">MIDI</abbr> files.</li>
+<li>A <strong>sequencer</strong> <strong>records</strong> <abbr title="Musical Instrument Digital Interface">MIDI</abbr> messages from a keyboard, lets you <strong>edit</strong> them (fix a wrong note, change the instrument, quantize the timing) and plays them back.</li>
+<li>A <strong>DAW</strong> (Digital Audio Workstation, such as FL Studio, Cubase or GarageBand) combines a sequencer with audio recording and mixing.</li>
+<li>A <strong>driver</strong> is the small piece of software that lets the operating system talk to the <abbr title="Musical Instrument Digital Interface">MIDI</abbr> hardware.</li>
+</ul>
+</details>
 <h2 id="checkpoint">Checkpoint<a class="headerlink" href="#checkpoint" title="Permanent link">&para;</a></h2>
 <details class="question">
 <summary>Name the two components of a <abbr title="Musical Instrument Digital Interface">MIDI</abbr> interface.</summary>
