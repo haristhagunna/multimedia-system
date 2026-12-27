@@ -6485,8 +6485,10 @@
 <div class="track-slot" data-unit="6" data-page="cd-rom"></div>
 
 <h2 id="why-cd-rom-differs-from-cd-da">Why <abbr title="Compact Disc Read-Only Memory">CD-ROM</abbr> differs from <abbr title="Compact Disc Digital Audio">CD-DA</abbr><a class="headerlink" href="#why-cd-rom-differs-from-cd-da" title="Permanent link">&para;</a></h2>
+<p><img alt="Why CD-ROM needs more protection than CD audio" class="unit-diagram" src="../../assets/diagrams/unit-06/20-audio-vs-data-errors.svg" /></p>
 <p>Computer data is <strong>much more sensitive to errors</strong> than audio (no repetition, interpolation or dropping possible) and needs <strong>smaller units for random access</strong>. So <abbr title="Compact Disc Read-Only Memory">CD-ROM</abbr> adds <strong>extra error correction</strong> and uses <strong>blocks</strong> (sectors) instead of whole tracks.</p>
 <h2 id="standard-yellow-book">Standard: Yellow Book<a class="headerlink" href="#standard-yellow-book" title="Permanent link">&para;</a></h2>
+<p><img alt="Yellow Book: mode 1, mode 2, and mixed-mode discs" class="unit-diagram" src="../../assets/diagrams/unit-06/21-yellow-book-modes.svg" /></p>
 <ul>
 <li><strong>Mode 1</strong>: for <strong>any data</strong> (computer data).</li>
 <li><strong>Mode 2</strong>: for <strong>compressed audio and video</strong> data.</li>
@@ -6494,11 +6496,7 @@
 <li><strong>Mixed-mode disc</strong>: data tracks first, then audio tracks.</li>
 </ul>
 <h2 id="structure-from-audio-bits-to-blocks">Structure: from audio bits to blocks<a class="headerlink" href="#structure-from-audio-bits-to-blocks" title="Permanent link">&para;</a></h2>
-<pre class="mermaid"><code>flowchart TB
-    A["Audio bits 1.41 Mbit/s"] --&gt; B["+ CIRC, control and display: 1.94 Mbit/s"]
-    B --&gt; C["+ EFM, merging bits, sync: frame of 588 channel bits, 4.32 Mbit/s"]
-    C --&gt; D["98 frames = 1 block: 2352 data bytes (7203 channel bytes)"]
-    D --&gt; E["About 333,000 blocks per CD"]</code></pre>
+<p><img alt="From audio bits to CD-ROM blocks" class="unit-diagram" src="../../assets/diagrams/unit-06/22-cd-rom-structure.svg" /></p>
 <ul>
 <li><strong>75 blocks per second</strong> (single speed). 1,411,200 ÷ 75 ÷ 8 = <strong>2,352 bytes per block</strong>.</li>
 <li>74 min × 60 × 75 = <strong>333,000 blocks</strong>.</li>
@@ -6511,6 +6509,7 @@
 </ul>
 </div>
 <h2 id="mode-1-block-2352-bytes">Mode 1 block (2,352 bytes)<a class="headerlink" href="#mode-1-block-2352-bytes" title="Permanent link">&para;</a></h2>
+<p><img alt="CD-ROM block layouts (2,352 bytes each), drawn to scale" class="unit-diagram" src="../../assets/diagrams/unit-06/23-mode1-mode2-blocks.svg" /></p>
 <table>
 <thead>
 <tr>
@@ -6552,6 +6551,7 @@
 <li>Used by most <abbr title="Compact Disc Read-Only Memory">CD-ROM</abbr> applications.</li>
 </ul>
 <h2 id="mode-2-block">Mode 2 block<a class="headerlink" href="#mode-2-block" title="Permanent link">&para;</a></h2>
+<p><img alt="Mode 1 versus mode 2: capacity and speed" class="unit-diagram" src="../../assets/diagrams/unit-06/24-mode-capacity.svg" /></p>
 <table>
 <thead>
 <tr>
@@ -6580,6 +6580,7 @@
 <li>Problem: <strong>mixing mode 1 and mode 2 blocks</strong> in one track.</li>
 </ul>
 <h2 id="average-access-time">Average access time<a class="headerlink" href="#average-access-time" title="Permanent link">&para;</a></h2>
+<p><img alt="Why CD-ROM access is slow (&gt; 300 ms average)" class="unit-diagram" src="../../assets/diagrams/unit-06/25-access-time.svg" /></p>
 <ul>
 <li><strong>Synchronization time</strong>: adapt the internal clock (milliseconds).</li>
 <li><strong>Seek time</strong>: move the laser to the radius, at most <strong>1 s</strong>.</li>
@@ -6587,6 +6588,7 @@
 <li>Maximum access time <strong>&gt; 1 s</strong>; average <strong>&gt; 300 ms</strong> (with caching). Reading <strong>audio and other data simultaneously in mode 1 is not possible</strong>.</li>
 </ul>
 <h2 id="file-system">File system<a class="headerlink" href="#file-system" title="Permanent link">&para;</a></h2>
+<p><img alt="ISO 9660: the CD-ROM file system" class="unit-diagram" src="../../assets/diagrams/unit-06/26-iso9660.svg" /></p>
 <ul>
 <li><abbr title="Compact Disc Read-Only Memory">CD-ROM</abbr> itself has <strong>no logical file format and no directory specification</strong>.</li>
 <li><strong>High Sierra proposal</strong>: industry group, the first file system, leading to <strong><abbr title="International Organization for Standardization">ISO</abbr> 9660</strong>.</li>
@@ -6595,6 +6597,7 @@
 <li><strong>Logical block size</strong> 512, 1,024 or 2,048 bytes (powers of 2); files begin at the start of a logical block.</li>
 </ul>
 <h2 id="cd-rom-extended-architecture-cd-romxa"><abbr title="Compact Disc Read-Only Memory">CD-ROM</abbr> Extended Architecture (<abbr title="CD-ROM Extended Architecture">CD-ROM/XA</abbr>)<a class="headerlink" href="#cd-rom-extended-architecture-cd-romxa" title="Permanent link">&para;</a></h2>
+<p><img alt="CD-ROM/XA: two block forms, interleaved in one track" class="unit-diagram" src="../../assets/diagrams/unit-06/27-xa-forms.svg" /></p>
 <ul>
 <li>Announced <strong>1988</strong> by <strong>Philips, Sony and Microsoft</strong>. Goal: <strong>simultaneous transfer of various media</strong>.</li>
 <li>Based on <strong><abbr title="Compact Disc Read-Only Memory">CD-ROM</abbr> mode 2, <abbr title="International Organization for Standardization">ISO</abbr> 9660 and <abbr title="Compact Disc Interactive">CD-I</abbr></strong>; an extension of the Yellow Book.</li>
@@ -6633,6 +6636,7 @@
 </tbody>
 </table>
 <h3 id="cd-romxa-audio-levels"><abbr title="CD-ROM Extended Architecture">CD-ROM/XA</abbr> audio levels<a class="headerlink" href="#cd-romxa-audio-levels" title="Permanent link">&para;</a></h3>
+<p><img alt="CD-ROM/XA audio levels: quality versus playing time" class="unit-diagram" src="../../assets/diagrams/unit-06/28-xa-audio-levels.svg" /></p>
 <table>
 <thead>
 <tr>
