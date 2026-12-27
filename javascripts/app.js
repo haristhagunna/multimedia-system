@@ -132,12 +132,10 @@
     };
   }
 
-  /* report-an-error link */
+  /* page footer: copyright line */
   function report() {
     var art = document.querySelector(".md-content__inner"); if (!art || art.querySelector(".report-err") || /\/decks\//.test(location.pathname)) return;
-    var h1 = document.querySelector(".md-content h1"), t = h1 ? h1.textContent.replace(/[\u00b6\s]+/g, " ").trim() : document.title;
-    var url = "https://github.com/haristhagunna/multimedia-system/issues/new?title=" + encodeURIComponent("Error report: " + t) + "&body=" + encodeURIComponent("Page: " + location.href + "\n\nWhat is wrong?\n\nWhat should it say?\n");
-    var p = document.createElement("p"); p.className = "report-err"; p.innerHTML = '<a href="' + url + '" target="_blank" rel="noopener">Found a mistake on this page? Report it</a> &middot; &copy; 2026 Er. Harish Thagunna';
+    var p = document.createElement("p"); p.className = "report-err"; p.innerHTML = '&copy; 2026 Er. Harish Thagunna';
     art.appendChild(p);
   }
 
