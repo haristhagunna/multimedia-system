@@ -6381,30 +6381,27 @@
 
 
 <h1 id="jpeg"><abbr title="Joint Photographic Experts Group">JPEG</abbr><a class="headerlink" href="#jpeg" title="Permanent link">&para;</a></h1>
-<p class="page-meta"><span>Unit 5</span><span>Notes</span><span>3 min read</span></p>
+<p class="page-meta"><span>Unit 5</span><span>Notes</span><span>4 min read</span></p>
 <div class="track-slot" data-unit="5" data-page="jpeg"></div>
 
 <p><strong><abbr title="Joint Photographic Experts Group">JPEG</abbr> (Joint Photographic Experts Group)</strong> is a <strong>lossy</strong> standard for compressing pictures and graphics. (<abbr title="Moving Picture Experts Group">MPEG</abbr> compresses video, MP3 audio.) It is a <strong>hybrid</strong> coder.</p>
 <h2 id="why-jpeg-works-on-8-8-blocks">Why <abbr title="Joint Photographic Experts Group">JPEG</abbr> works on 8 × 8 blocks<a class="headerlink" href="#why-jpeg-works-on-8-8-blocks" title="Permanent link">&para;</a></h2>
+<p><img alt="JPEG works on 8 × 8 blocks" class="unit-diagram" src="../../assets/diagrams/unit-05/17-jpeg-blocks.svg" /></p>
 <ul>
 <li>An image is a 2D array of pixels. A <strong>grayscale 640 × 480</strong> picture has 307,200 pixels = <strong>2,457,600 bits</strong>; a <strong>colour</strong> picture of the same size is <strong>7,372,800 bits</strong> (× 24 bits).</li>
 <li><abbr title="Joint Photographic Experts Group">JPEG</abbr> divides the picture into <strong>8 × 8 pixel blocks</strong> because the number of operations per picture then grows with the block size squared and stays small.</li>
 <li>The whole idea is to change the picture into a <strong>linear set of numbers that reveals the redundancies</strong>, which are then removed by lossless methods.</li>
 </ul>
 <h2 id="the-compression-pipeline">The compression pipeline<a class="headerlink" href="#the-compression-pipeline" title="Permanent link">&para;</a></h2>
-<pre class="mermaid"><code>flowchart LR
-    A["Colour transform RGB to YCbCr"] --&gt; B["Down-sampling of chrominance"]
-    B --&gt; C["Block preparation 8x8"]
-    C --&gt; D["Forward DCT"]
-    D --&gt; E["Quantization"]
-    E --&gt; F["Entropy encoding: zigzag + Huffman"]
-    F --&gt; G["Compressed data"]</code></pre>
+<p><img alt="The JPEG compression pipeline" class="unit-diagram" src="../../assets/diagrams/unit-05/18-jpeg-pipeline.svg" /></p>
+<p><img alt="Colour transform and chroma down-sampling" class="unit-diagram" src="../../assets/diagrams/unit-05/19-ycbcr-subsampling.svg" /></p>
 <p>Decompression reverses the steps: <strong>decoding → de-quantization → inverse <abbr title="Discrete Cosine Transform">DCT</abbr> → up-sampling → colour transform back</strong>.</p>
 <div class="admonition info">
 <p class="admonition-title">Extra</p>
 <p>The standard schematic lists colour transform (<abbr title="Red, Green, Blue">RGB</abbr> to <abbr title="Luminance (Y) and two colour-difference signals">YUV</abbr>) and down-sampling before <abbr title="Discrete Cosine Transform">DCT</abbr>. The reason is the same as in <a href="../../unit-04/video-transmission/">Video</a>: the eye is less sensitive to chrominance, so Cb and Cr can be stored at lower resolution (for example one sample per 2 × 2 pixels).</p>
 </div>
 <h2 id="discrete-cosine-transform-dct">Discrete Cosine Transform (<abbr title="Discrete Cosine Transform">DCT</abbr>)<a class="headerlink" href="#discrete-cosine-transform-dct" title="Permanent link">&para;</a></h2>
+<p><img alt="What the DCT does: describe a block as a mix of patterns" class="unit-diagram" src="../../assets/diagrams/unit-05/20-dct-basis.svg" /></p>
 <ul>
 <li>Separates the image into parts of <strong>different spatial frequencies</strong>.</li>
 <li><strong>Most of the information sits in the very low-frequency components</strong>; the rest have small values that need few bits.</li>
@@ -6416,6 +6413,7 @@
 <div class="arithmatex">\[F(u,v)=\frac{2}{N}\,C(u)C(v)\sum_{x=0}^{N-1}\sum_{y=0}^{N-1} f(x,y)\cos\!\Big[\tfrac{(2x+1)u\pi}{2N}\Big]\cos\!\Big[\tfrac{(2y+1)v\pi}{2N}\Big]\]</div>
 <p>You are not usually asked to evaluate the formula, but you should recognise it as the <strong>2D <abbr title="Discrete Cosine Transform">DCT</abbr></strong> (N = 8 for <abbr title="Joint Photographic Experts Group">JPEG</abbr>).</p>
 <h2 id="quantization">Quantization<a class="headerlink" href="#quantization" title="Permanent link">&para;</a></h2>
+<p><img alt="Quantization: divide, round, and most numbers become 0" class="unit-diagram" src="../../assets/diagrams/unit-05/21-quantization.svg" /></p>
 <ul>
 <li><abbr title="Joint Photographic Experts Group">JPEG</abbr> uses a <strong>table of 64 entries</strong>; each entry is the divisor for one <abbr title="Discrete Cosine Transform">DCT</abbr> coefficient. Coefficient ÷ table entry, <strong>rounded to an integer</strong>.</li>
 <li><strong>Less important (high-frequency) coefficients</strong> get large divisors and mostly become <strong>0</strong>. This discarding is the <strong>lossy</strong> step. A larger table gives more compression and lower quality.</li>
@@ -6430,9 +6428,9 @@
 <li><strong>AC coefficients</strong> are read in <strong>zigzag order</strong>, from the top left toward the bottom right, so the many <strong>zeros are grouped together</strong> at the end.</li>
 <li>The zero runs are then packed (run-length idea) and <strong>Huffman coded</strong> (or arithmetic coded in the expanded mode).</li>
 </ol>
-<pre class="mermaid"><code>flowchart LR
-    Z["Zigzag scan: low frequency first, zeros last"] --&gt; R["Run-length of zeros"] --&gt; H["Huffman / arithmetic coding"]</code></pre>
+<p><img alt="Entropy encoding: zigzag scan, then run-length and Huffman" class="unit-diagram" src="../../assets/diagrams/unit-05/22-zigzag.svg" /></p>
 <h2 id="jpeg-modes"><abbr title="Joint Photographic Experts Group">JPEG</abbr> modes<a class="headerlink" href="#jpeg-modes" title="Permanent link">&para;</a></h2>
+<p><img alt="JPEG modes: sequential versus progressive build-up" class="unit-diagram" src="../../assets/diagrams/unit-05/23-jpeg-modes.svg" /></p>
 <table>
 <thead>
 <tr>

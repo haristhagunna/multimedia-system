@@ -6297,6 +6297,7 @@
 <div class="track-slot" data-unit="5" data-page="prediction-and-adaptive"></div>
 
 <h2 id="prediction-differential-coding">Prediction (differential) coding<a class="headerlink" href="#prediction-differential-coding" title="Permanent link">&para;</a></h2>
+<p><img alt="Prediction (DPCM): send the difference, not the value" class="unit-diagram" src="../../assets/diagrams/unit-05/14-dpcm.svg" /></p>
 <p><strong>Idea:</strong> neighbouring samples or pixels are similar, so instead of coding each value we <strong>predict</strong> it from earlier values and code only the <strong>prediction error (difference)</strong>. Differences are small and cluster near zero, so they need fewer bits (and entropy coding handles them well).</p>
 <p><strong>Delta / DPCM:</strong> send the first value, then the difference to the previous one.</p>
 <table>
@@ -6328,6 +6329,8 @@
 <li><abbr title="Joint Photographic Experts Group">JPEG</abbr> codes the <strong>DC coefficient</strong> of each block as the difference from the previous block's DC.</li>
 </ul>
 <h2 id="adaptive-compression">Adaptive compression<a class="headerlink" href="#adaptive-compression" title="Permanent link">&para;</a></h2>
+<p><img alt="Static versus adaptive compression" class="unit-diagram" src="../../assets/diagrams/unit-05/15-static-vs-adaptive.svg" /></p>
+<p><img alt="Dictionary coding (LZ77): replace a repeat by a pointer back" class="unit-diagram" src="../../assets/diagrams/unit-05/16-lz77.svg" /></p>
 <p><strong>Static</strong> methods (the Huffman example) need the statistics first and a fixed table. <strong>Adaptive</strong> methods learn the statistics <strong>while coding</strong>, so no table is sent and the codes follow changing data.</p>
 <table>
 <thead>

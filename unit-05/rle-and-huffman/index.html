@@ -6353,6 +6353,7 @@
 <div class="track-slot" data-unit="5" data-page="rle-and-huffman"></div>
 
 <h2 id="run-length-encoding-rle">Run-length encoding (<abbr title="Run-Length Encoding">RLE</abbr>)<a class="headerlink" href="#run-length-encoding-rle" title="Permanent link">&para;</a></h2>
+<p><img alt="Run-length encoding (RLE)" class="unit-diagram" src="../../assets/diagrams/unit-05/09-rle.svg" /></p>
 <p>A <strong>run</strong> is a sequence in which the same value occurs in many consecutive elements. <abbr title="Run-Length Encoding">RLE</abbr> stores each run as <strong>(value, count)</strong> instead of repeating it. It is <strong>lossless</strong>.</p>
 <table>
 <thead>
@@ -6396,6 +6397,7 @@
 <li>Time complexity <strong>θ(n log n)</strong>.</li>
 </ul>
 <h3 id="algorithm">Algorithm<a class="headerlink" href="#algorithm" title="Permanent link">&para;</a></h3>
+<p><img alt="Building a Huffman tree: always merge the two smallest" class="unit-diagram" src="../../assets/diagrams/unit-05/10-huffman-merges.svg" /></p>
 <ol>
 <li>Count the frequency of each character.</li>
 <li>Put characters in a <strong>priority queue</strong> sorted by increasing frequency.</li>
@@ -6413,13 +6415,7 @@
 <li>Next smallest: 4 and A(5) → node <strong>9</strong> (4 left, A right).</li>
 <li>Next: C(6) and 9 → node <strong>15</strong> (C left, 9 right).</li>
 </ol>
-<pre class="mermaid"><code>flowchart TB
-    R["15"] -- 0 --&gt; C["C (6)"]
-    R -- 1 --&gt; N9["9"]
-    N9 -- 0 --&gt; N4["4"]
-    N9 -- 1 --&gt; A["A (5)"]
-    N4 -- 0 --&gt; B["B (1)"]
-    N4 -- 1 --&gt; D["D (3)"]</code></pre>
+<p><img alt="The finished Huffman tree and its codes" class="unit-diagram" src="../../assets/diagrams/unit-05/11-huffman-tree.svg" /></p>
 <table>
 <thead>
 <tr>
@@ -6468,7 +6464,8 @@
 <div class="admonition example">
 <p class="admonition-title">A second example to practise</p>
 <p>Frequencies per 100 characters: A 45, B 13, C 12, D 16, E 9, F 5.
-Merges: F5 + E9 = 14; C12 + B13 = 25; 14 + D16 = 30; 25 + 30 = 55; A45 + 55 = 100.
+Merges: F5 + E9 = 14; C12 + B13 = 25; 14 + D16 = 30; 25 + 30 = 55; A45 + 55 = 100.</p>
+<p><img alt="Second Huffman example (per 100 characters)" class="unit-diagram" src="../../assets/diagrams/unit-05/12-huffman-second-example.svg" />
 One valid code set: <strong>A = 0, C = 100, B = 101, F = 1100, E = 1101, D = 111</strong>.
 Bits = 45×1 + 12×3 + 13×3 + 5×4 + 9×4 + 16×3 = <strong>224</strong> bits, against 300 bits with a fixed 3-bit code (about 25 % saving).
 Ties may be broken differently, so another correct tree may give different codes but the <strong>same total (224)</strong>.</p>
@@ -6479,6 +6476,7 @@ Ties may be broken differently, so another correct tree may give different codes
 <p>Always show: frequency table → merge steps → tree with 0/1 labels → code table → total bits and comparison with 8 bits per character. State "the tree is sent too" if the question asks the compressed size.</p>
 </div>
 <h2 id="arithmetic-coding">Arithmetic coding<a class="headerlink" href="#arithmetic-coding" title="Permanent link">&para;</a></h2>
+<p><img alt="Arithmetic coding: one number for the whole message" class="unit-diagram" src="../../assets/diagrams/unit-05/13-arithmetic-coding.svg" /></p>
 <ul>
 <li>Unlike Huffman (one codeword per character), arithmetic coding gives <strong>one codeword for a whole string</strong>.</li>
 <li>First divide the range <strong>0 to 1</strong> into segments, one per character (including a <strong>termination character</strong>), each segment sized by the character's <strong>probability</strong>. The message narrows the interval step by step.</li>

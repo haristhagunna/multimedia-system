@@ -6375,12 +6375,15 @@
 <div class="track-slot" data-unit="5" data-page="mpeg-h261-dvi"></div>
 
 <h2 id="mpeg"><abbr title="Moving Picture Experts Group">MPEG</abbr><a class="headerlink" href="#mpeg" title="Permanent link">&para;</a></h2>
+<p><img alt="MPEG: video with sound, built on JPEG and H.261" class="unit-diagram" src="../../assets/diagrams/unit-05/24-mpeg-overview.svg" /></p>
 <ul>
 <li>The <strong>Moving Pictures Experts Group</strong> was formed by <strong><abbr title="International Organization for Standardization">ISO</abbr></strong> to set standards for multimedia applications that use <strong>video with sound</strong>.</li>
 <li>The video data rate must not exceed <strong>1,856,000 bits/s</strong>; audio uses <strong>32 to 448 kbit/s</strong>, giving acceptable video and audio quality.</li>
 <li><abbr title="Moving Picture Experts Group">MPEG</abbr> builds on <strong><abbr title="Joint Photographic Experts Group">JPEG</abbr></strong> (a moving picture is a sequence of still images) and on <strong>H.261</strong>, with which compatibility was sought in some areas.</li>
 </ul>
 <h3 id="two-kinds-of-redundancy">Two kinds of redundancy<a class="headerlink" href="#two-kinds-of-redundancy" title="Permanent link">&para;</a></h3>
+<p><img alt="Two kinds of redundancy in video" class="unit-diagram" src="../../assets/diagrams/unit-05/25-spatial-temporal.svg" /></p>
+<p><img alt="Motion estimation and motion compensation" class="unit-diagram" src="../../assets/diagrams/unit-05/26-motion-compensation.svg" /></p>
 <table>
 <thead>
 <tr>
@@ -6446,12 +6449,9 @@
 <p class="admonition-title">Typical sequence (for example I, B, B, P, B, B, P … I)</p>
 <p>Display order: <strong>I B B P B B P B B I</strong>. Coding order: <strong>I P B B P B B I B B</strong>, because each B needs the next P first.</p>
 </div>
-<pre class="mermaid"><code>flowchart LR
-    I1["I"] --&gt; B1["B"] --&gt; B2["B"] --&gt; P1["P"] --&gt; B3["B"] --&gt; B4["B"] --&gt; P2["P"] --&gt; I2["I"]
-    I1 -. "prediction" .-&gt; P1
-    P1 -. "prediction" .-&gt; P2
-    P1 -. "backward" .-&gt; B1</code></pre>
+<p><img alt="MPEG frame types: I, P and B in a group of pictures" class="unit-diagram" src="../../assets/diagrams/unit-05/27-ipb-frames.svg" /></p>
 <h2 id="h261-px64">H.261 (px64)<a class="headerlink" href="#h261-px64" title="Permanent link">&para;</a></h2>
+<p><img alt="H.261 (px64): video calls over ISDN" class="unit-diagram" src="../../assets/diagrams/unit-05/28-h261.svg" /></p>
 <div class="admonition info">
 <p class="admonition-title">Extra</p>
 <p>Only says H.261 existed before <abbr title="Moving Picture Experts Group">MPEG</abbr> and that <abbr title="Moving Picture Experts Group">MPEG</abbr> tries to stay compatible with it. The usual textbook description:</p>
@@ -6463,6 +6463,7 @@
 </ul>
 </div>
 <h2 id="dvi-digital-video-interactive"><abbr title="Digital Video Interactive">DVI</abbr> (Digital Video Interactive)<a class="headerlink" href="#dvi-digital-video-interactive" title="Permanent link">&para;</a></h2>
+<p><img alt="DVI (Digital Video Interactive): two compression levels" class="unit-diagram" src="../../assets/diagrams/unit-05/29-dvi.svg" /></p>
 <div class="admonition info">
 <p class="admonition-title">Extra</p>
 <p><abbr title="Digital Video Interactive">DVI</abbr> appears as <abbr title="Digital Video Interactive">DVI</abbr> as a hybrid-coding example and nothing else. Textbook summary: an <strong>Intel/IBM</strong> technology (originally from RCA) for <strong>interactive video on <abbr title="Compact Disc Read-Only Memory">CD-ROM</abbr></strong>, with two compression levels, <strong>presentation-level video (PLV)</strong> compressed offline at high quality and <strong>real-time video (RTV)</strong> compressed on the fly at lower quality, using hardware chips. It was a forerunner of the <abbr title="Moving Picture Experts Group">MPEG</abbr> approach.</p>

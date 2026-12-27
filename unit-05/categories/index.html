@@ -6318,16 +6318,9 @@
 <p class="page-meta"><span>Unit 5</span><span>Notes</span><span>1 min read</span></p>
 <div class="track-slot" data-unit="5" data-page="categories"></div>
 
-<pre class="mermaid"><code>flowchart TB
-    A["Coding techniques"] --&gt; E["Entropy coding (lossless)"]
-    A --&gt; S["Source coding (usually lossy)"]
-    A --&gt; H["Hybrid coding"]
-    E --&gt; E1["Run-length"]
-    E --&gt; E2["Huffman"]
-    E --&gt; E3["Arithmetic"]
-    S --&gt; S1["DCT, prediction, subband, ..."]
-    H --&gt; H1["JPEG, MPEG, H.261, DVI"]</code></pre>
+<p><img alt="Categories of coding" class="unit-diagram" src="../../assets/diagrams/unit-05/05-coding-categories.svg" /></p>
 <h2 id="entropy-coding">Entropy coding<a class="headerlink" href="#entropy-coding" title="Permanent link">&para;</a></h2>
+<p><img alt="Entropy coding: just bytes, meaning ignored" class="unit-diagram" src="../../assets/diagrams/unit-05/06-entropy-coding.svg" /></p>
 <ul>
 <li>Used for <strong>any medium</strong>, regardless of its characteristics.</li>
 <li>Data is viewed as a <strong>sequence of digital values; semantics are ignored</strong>.</li>
@@ -6335,6 +6328,7 @@
 <li>Examples: <strong>run-length, Huffman, arithmetic</strong> coding.</li>
 </ul>
 <h2 id="source-coding">Source coding<a class="headerlink" href="#source-coding" title="Permanent link">&para;</a></h2>
+<p><img alt="Source coding: use the meaning, drop what we cannot perceive" class="unit-diagram" src="../../assets/diagrams/unit-05/07-source-coding.svg" /></p>
 <ul>
 <li>Takes the <strong>semantics</strong> of the information into account.</li>
 <li>With lossy compression the decoded data is <strong>similar but not identical</strong>. Example (audio): melody, rhythm and overall quality are kept, but <strong>high-frequency sounds may be removed or reduced</strong>.</li>
@@ -6342,6 +6336,7 @@
 <li>Examples: <abbr title="Discrete Cosine Transform">DCT</abbr>, prediction, subband coding.</li>
 </ul>
 <h2 id="hybrid-coding">Hybrid coding<a class="headerlink" href="#hybrid-coding" title="Permanent link">&para;</a></h2>
+<p><img alt="Hybrid coding = source stage + entropy stage" class="unit-diagram" src="../../assets/diagrams/unit-05/08-hybrid-coding.svg" /></p>
 <p>Combines <strong>source coding and entropy coding</strong> to improve the compression ratio while keeping quality. Examples: <strong><abbr title="Moving Picture Experts Group">MPEG</abbr>, <abbr title="Joint Photographic Experts Group">JPEG</abbr>, H.261, <abbr title="Digital Video Interactive">DVI</abbr></strong>.</p>
 <table>
 <thead>
