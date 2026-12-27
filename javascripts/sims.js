@@ -1,4 +1,4 @@
-/* Multimedia System - interactive simulators
+/* Multimedia Application - interactive simulators
    Copyright (c) 2026 Er. Harish Thagunna. All rights reserved. */
 (function () {
   "use strict";

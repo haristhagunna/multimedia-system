@@ -1,4 +1,4 @@
-/* Multimedia System - interactive features
+/* Multimedia Application - interactive features
    Copyright (c) 2026 Er. Harish Thagunna. All rights reserved. */
 (function () {
   "use strict";
