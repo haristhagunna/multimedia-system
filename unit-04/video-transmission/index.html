@@ -6381,10 +6381,11 @@
 
 
 <h1 id="video-transmission-and-digitization">Video Transmission and Digitization<a class="headerlink" href="#video-transmission-and-digitization" title="Permanent link">&para;</a></h1>
-<p class="page-meta"><span>Unit 4</span><span>Notes</span><span>3 min read</span></p>
+<p class="page-meta"><span>Unit 4</span><span>Notes</span><span>4 min read</span></p>
 <div class="track-slot" data-unit="4" data-page="video-transmission"></div>
 
 <h2 id="transmission-standards-and-colour-encoding">Transmission standards and colour encoding<a class="headerlink" href="#transmission-standards-and-colour-encoding" title="Permanent link">&para;</a></h2>
+<p><img alt="Component video versus composite video" class="unit-diagram" src="../../assets/diagrams/unit-04/14-component-vs-composite.svg" /></p>
 <ul>
 <li>Transmission standards: <strong><abbr title="National Television System Committee">NTSC</abbr></strong> (National Television System Committee) and <strong><abbr title="Phase Alternating Line">PAL</abbr></strong> (Phase Alternating Line).</li>
 <li>Colour encoding approaches: <strong><abbr title="Red, Green, Blue">RGB</abbr>, <abbr title="Luminance (Y) and two colour-difference signals">YUV</abbr>, <abbr title="Luminance and in-phase/quadrature chrominance (NTSC)">YIQ</abbr></strong> (together called <strong>component signals</strong>) and <strong>composite</strong>.</li>
@@ -6431,12 +6432,14 @@
 </tbody>
 </table>
 <h2 id="rgb-signal"><abbr title="Red, Green, Blue">RGB</abbr> signal<a class="headerlink" href="#rgb-signal" title="Permanent link">&para;</a></h2>
+<p><img alt="RGB: additive colour mixing" class="unit-diagram" src="../../assets/diagrams/unit-04/15-rgb-additive.svg" /></p>
 <ul>
 <li>Separate <strong>red, green and blue</strong> signals (three wires per pixel stream). Every colour is a combination of the three primaries by <strong>additive mixing</strong>.</li>
 <li>Values are normalised so that <strong>R + G + B = 1 gives neutral white</strong>.</li>
 <li>Used by <strong>computer monitors</strong>; best reproduction, but needs more bandwidth and tight synchronisation.</li>
 </ul>
 <h2 id="yuv-signal"><abbr title="Luminance (Y) and two colour-difference signals">YUV</abbr> signal<a class="headerlink" href="#yuv-signal" title="Permanent link">&para;</a></h2>
+<p><img alt="YUV encoding (PAL)" class="unit-diagram" src="../../assets/diagrams/unit-04/16-yuv-encoder.svg" /></p>
 <ul>
 <li>The eye is <strong>more sensitive to brightness (luminance) than to colour (chrominance)</strong>, so brightness is separated from colour.</li>
 </ul>
@@ -6453,6 +6456,7 @@ $$U = 0.493\,(B - Y) \qquad V = 0.877\,(R - Y)\]</div>
 <p>The factors 0.493 and 0.877 are the usual scaling constants. The coefficients 0.30, 0.59, 0.11 sum to 1, as they must.</p>
 </div>
 <h2 id="yiq-signal"><abbr title="Luminance and in-phase/quadrature chrominance (NTSC)">YIQ</abbr> signal<a class="headerlink" href="#yiq-signal" title="Permanent link">&para;</a></h2>
+<p><img alt="YIQ (NTSC): giving each signal only the bandwidth it needs" class="unit-diagram" src="../../assets/diagrams/unit-04/17-yiq-bandwidth.svg" /></p>
 <ul>
 <li>Similar to <abbr title="Luminance (Y) and two colour-difference signals">YUV</abbr>, used by the <strong><abbr title="National Television System Committee">NTSC</abbr></strong> colour system. <strong>Y</strong> is luminance, <strong>I</strong> and <strong>Q</strong> are chrominance.</li>
 <li>It takes advantage of <strong>human colour response</strong>: the eye is more sensitive to <strong>orange–blue (I)</strong> than to <strong>purple–green (Q)</strong>, so <strong>Q needs less bandwidth</strong>.</li>
@@ -6462,6 +6466,7 @@ $$U = 0.493\,(B - Y) \qquad V = 0.877\,(R - Y)\]</div>
 <p>The standard <abbr title="National Television System Committee">NTSC</abbr> equations are Y = 0.299R + 0.587G + 0.114B, I = 0.596R − 0.274G − 0.322B, Q = 0.211R − 0.523G + 0.312B. Slides often show them only as pictures, so learn the <em>idea</em> (Y plus two chrominance, Q needs least bandwidth) and quote the equations only if your teacher expects them.</p>
 </div>
 <h2 id="composite-signal">Composite signal<a class="headerlink" href="#composite-signal" title="Permanent link">&para;</a></h2>
+<p><img alt="Inside a composite signal: colour hides inside the brightness band" class="unit-diagram" src="../../assets/diagrams/unit-04/18-composite-spectrum.svg" /></p>
 <ul>
 <li>All information (luminance plus chrominance) is <strong>mixed into one signal on a carrier wave</strong>. The components <abbr title="Red, Green, Blue">RGB</abbr>, <abbr title="Luminance (Y) and two colour-difference signals">YUV</abbr> or <abbr title="Luminance and in-phase/quadrature chrominance (NTSC)">YIQ</abbr> must be combined.</li>
 <li>Because they share one signal, <strong>interference</strong> may occur, so a suitable <strong>modulation</strong> is used. Example: in <abbr title="National Television System Committee">NTSC</abbr> the chrominance signals <strong>I and Q are combined into a chroma signal kept at a high frequency within the channel shared with luminance Y</strong>.</li>
@@ -6476,6 +6481,7 @@ $$U = 0.493\,(B - Y) \qquad V = 0.877\,(R - Y)\]</div>
     U --&gt; C
     V --&gt; C</code></pre>
 <h2 id="digitization">Digitization<a class="headerlink" href="#digitization" title="Permanent link">&para;</a></h2>
+<p><img alt="Digitizing video: sampling, quantizing, then frame after frame" class="unit-diagram" src="../../assets/diagrams/unit-04/19-video-digitization.svg" /></p>
 <ul>
 <li><strong>Digitization</strong> converts the analog video signal to digital form: better quality, easier storage and transmission.</li>
 <li>Two steps: <strong>sampling</strong> digitizes the <strong>spatial position</strong> (divide the picture into an <strong>M × N array of points</strong>); <strong>quantizing</strong> digitizes the <strong>colour/brightness</strong> (divide the signal into a range of grey-level values).</li>

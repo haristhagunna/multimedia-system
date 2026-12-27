@@ -6491,10 +6491,12 @@
 
 
 <h1 id="video-and-visual-representation">Video and Visual Representation<a class="headerlink" href="#video-and-visual-representation" title="Permanent link">&para;</a></h1>
-<p class="page-meta"><span>Unit 4</span><span>Notes</span><span>5 min read</span></p>
+<p class="page-meta"><span>Unit 4</span><span>Notes</span><span>6 min read</span></p>
 <div class="track-slot" data-unit="4" data-page="video-representation"></div>
 
 <h2 id="what-is-video">What is video?<a class="headerlink" href="#what-is-video" title="Permanent link">&para;</a></h2>
+<p><img alt="Video = still frames shown fast" class="unit-diagram" src="../../assets/diagrams/unit-04/01-frames-persistence.svg" /></p>
+<p><img alt="How a CRT television draws the picture" class="unit-diagram" src="../../assets/diagrams/unit-04/02-crt-scanning.svg" /></p>
 <ul>
 <li><strong>Video</strong> is a combination of <strong>image and audio</strong>. It consists of a set of <strong>still images called frames</strong>, displayed at a fixed speed called the <strong>frame rate</strong> (frames per second, <strong>fps</strong>).</li>
 <li>Because of <strong>persistence of vision</strong>, the eye cannot separate the frames when they are shown fast enough and sees an <strong>illusion of motion</strong>.</li>
@@ -6509,6 +6511,8 @@
     V --&gt; C["Digitization"]</code></pre>
 <p>The goal of <strong>visual representation</strong> is to give the observer as realistic a picture of a scene as possible, so the picture must convey the <strong>spatial and temporal content</strong> of the scene accurately. <abbr title="Digital Video Interactive">DVI</abbr> appears as the following measures.</p>
 <h2 id="1-vertical-detail-and-viewing-distance">1. Vertical detail and viewing distance<a class="headerlink" href="#1-vertical-detail-and-viewing-distance" title="Permanent link">&para;</a></h2>
+<p><img alt="Aspect ratio = width ÷ height" class="unit-diagram" src="../../assets/diagrams/unit-04/03-aspect-ratio.svg" /></p>
+<p><img alt="Kell factor: why not every scan line counts" class="unit-diagram" src="../../assets/diagrams/unit-04/04-kell-factor.svg" /></p>
 <ul>
 <li>Geometry of the picture follows the <strong>aspect ratio = picture width / height</strong>. For TV and old PC monitors it is <strong>4/3 = 1.33</strong>; for widescreen it is <strong>16/9</strong>.</li>
 <li><strong>Vertical detail</strong> is set by the <strong>number of scanning lines</strong>: more lines mean better vertical resolution (1080p has more vertical detail than 720p).</li>
@@ -6521,18 +6525,22 @@
 <p>Active lines = 576. Effective vertical = 576 × 0.7 = <strong>403.2 lines</strong>. Required horizontal = 4/3 × 403.2 = <strong>537.6</strong>.</p>
 </div>
 <h2 id="2-horizontal-detail-and-picture-width">2. Horizontal detail and picture width<a class="headerlink" href="#2-horizontal-detail-and-picture-width" title="Permanent link">&para;</a></h2>
+<p><img alt="Horizontal detail and keeping the aspect ratio" class="unit-diagram" src="../../assets/diagrams/unit-04/05-horizontal-detail.svg" /></p>
 <ul>
 <li>Horizontal detail depends on the <strong>video bandwidth</strong> and the <strong>number of pixels per line</strong>; higher bandwidth gives better horizontal clarity.</li>
 <li>The transmitted picture need not be the same size as the original, but the <strong>aspect ratio must be the same</strong>, otherwise the picture looks too wide or too narrow (stretched).</li>
 </ul>
 <h2 id="3-total-detail-content">3. Total detail content<a class="headerlink" href="#3-total-detail-content" title="Permanent link">&para;</a></h2>
+<p><img alt="Total detail content = horizontal × vertical picture elements" class="unit-diagram" src="../../assets/diagrams/unit-04/06-total-detail.svg" /></p>
 <p>The <strong>total number of picture elements</strong> = vertical × horizontal elements. It measures the <strong>amount of information</strong> (texture, edges, fine detail). Complex images need higher resolution and higher bandwidth.</p>
 <h2 id="4-perception-of-depth">4. Perception of depth<a class="headerlink" href="#4-perception-of-depth" title="Permanent link">&para;</a></h2>
+<p><img alt="Perception of depth" class="unit-diagram" src="../../assets/diagrams/unit-04/07-depth-perception.svg" /></p>
 <ul>
 <li>In natural vision, depth comes mainly from the <strong>angular separation of the images</strong> seen by the two eyes.</li>
 <li>On flat TV, depth is <strong>inferred</strong> from perspective, the <strong>focal length of the lens</strong> and the <strong>depth of focus</strong>. Shadows, motion and stereoscopic (3D) vision also help.</li>
 </ul>
 <h2 id="5-luminance-and-chrominance">5. Luminance and chrominance<a class="headerlink" href="#5-luminance-and-chrominance" title="Permanent link">&para;</a></h2>
+<p><img alt="Luminance (Y) and chrominance (U, V)" class="unit-diagram" src="../../assets/diagrams/unit-04/08-luminance-chrominance.svg" /></p>
 <ul>
 <li>Colour is produced by three signals proportional to the <strong>red, green and blue</strong> intensities.</li>
 <li>For transmission and storage a different split is used: <strong>one luminance (brightness) signal Y</strong> and <strong>two colour-difference (chrominance) signals U and V</strong>.</li>
@@ -6541,8 +6549,10 @@
 <li>Recall colour mixing: yellow + red = orange, yellow + blue = green.</li>
 </ul>
 <h2 id="6-temporal-aspects-of-illumination">6. Temporal aspects of illumination<a class="headerlink" href="#6-temporal-aspects-of-illumination" title="Permanent link">&para;</a></h2>
+<p><img alt="Temporal aspect of illumination" class="unit-diagram" src="../../assets/diagrams/unit-04/09-temporal-illumination.svg" /></p>
 <p>The eye detects motion when <strong>slightly different still images</strong> follow each other rapidly. This is the basis of cinema and TV. Two conditions are needed: the <strong>rate of succession must be high</strong>, and <strong>vision must persist across the interval</strong> between flashes. Sudden brightness changes cause discomfort, smooth transitions improve quality.</p>
 <h2 id="7-continuity-of-motion">7. Continuity of motion<a class="headerlink" href="#7-continuity-of-motion" title="Permanent link">&para;</a></h2>
+<p><img alt="Continuity of motion: frame rate scale" class="unit-diagram" src="../../assets/diagrams/unit-04/10-frame-rates.svg" /></p>
 <ul>
 <li><strong>Frame rate</strong> = how often new display data is updated per second.</li>
 <li>Motion is seen as continuous only above <strong>15 fps</strong>; below that two frames can be told apart.</li>
@@ -6550,6 +6560,8 @@
 <li><strong><abbr title="National Television System Committee">NTSC</abbr></strong>: nominally 30, changed to <strong>29.97 fps</strong>. <strong><abbr title="Phase Alternating Line">PAL</abbr></strong>: <strong>25 fps</strong> (25 Hz repetition).</li>
 </ul>
 <h2 id="8-flicker">8. Flicker<a class="headerlink" href="#8-flicker" title="Permanent link">&para;</a></h2>
+<p><img alt="Curing flicker with interlaced scanning" class="unit-diagram" src="../../assets/diagrams/unit-04/11-interlaced-scanning.svg" /></p>
+<p><img alt="The 625-line system split into two fields" class="unit-diagram" src="../../assets/diagrams/unit-04/12-625-line-fields.svg" /></p>
 <ul>
 <li><strong>Refresh rate</strong> = number of times the display redraws its scan lines per second. If it is too low, brightness fluctuates periodically: the <strong>flicker effect</strong>. A cinema film at 16 pictures per second flickers.</li>
 <li><strong>Minimum refresh rate to avoid flicker: 50 Hz.</strong></li>
@@ -6565,6 +6577,7 @@
 <p>625 lines per frame → <strong>312.5 lines per field</strong>, of which <strong>292.5 are active (trace) lines</strong> and <strong>20 are vertical retrace</strong>. The same holds for the second field.</p>
 </div>
 <h2 id="9-temporal-aspect-of-video-bandwidth">9. Temporal aspect of video bandwidth<a class="headerlink" href="#9-temporal-aspect-of-video-bandwidth" title="Permanent link">&para;</a></h2>
+<p><img alt="Temporal aspect of video bandwidth" class="unit-diagram" src="../../assets/diagrams/unit-04/13-video-bandwidth.svg" /></p>
 <ul>
 <li>The eye needs a frame scanned every <strong>1/25 second</strong>; scan rate and resolution fix the bandwidth.</li>
 <li>In one cycle of the video frequency <strong>two horizontally adjacent pixels</strong> can be scanned, hence the divide by 2.</li>

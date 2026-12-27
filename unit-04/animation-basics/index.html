@@ -6337,10 +6337,12 @@
 
 
 <h1 id="animation-basics">Animation Basics<a class="headerlink" href="#animation-basics" title="Permanent link">&para;</a></h1>
-<p class="page-meta"><span>Unit 4</span><span>Notes</span><span>2 min read</span></p>
+<p class="page-meta"><span>Unit 4</span><span>Notes</span><span>3 min read</span></p>
 <div class="track-slot" data-unit="4" data-page="animation-basics"></div>
 
 <h2 id="what-is-animation">What is animation?<a class="headerlink" href="#what-is-animation" title="Permanent link">&para;</a></h2>
+<p><img alt="Animation is built on key frames" class="unit-diagram" src="../../assets/diagrams/unit-04/26-keyframes.svg" /></p>
+<p><img alt="Motion dynamics versus update dynamics" class="unit-diagram" src="../../assets/diagrams/unit-04/27-motion-vs-update.svg" /></p>
 <ul>
 <li><strong>Animation</strong> is making something look and feel alive: it covers <strong>all changes that have a visual effect</strong> (time-varying position, shape, colour, transparency, structure, texture).</li>
 <li><strong>Computer-based animation</strong> is done with a computer having graphical tools; similar images are displayed quickly. It is based on the <strong>keyframe</strong> concept: a <strong>keyframe</strong> holds the positions (begin and end of a transition) of the objects.</li>
@@ -6368,11 +6370,7 @@
 </tbody>
 </table>
 <h2 id="stages-of-the-process">Stages of the process<a class="headerlink" href="#stages-of-the-process" title="Permanent link">&para;</a></h2>
-<pre class="mermaid"><code>flowchart LR
-    I["Input process: digitize drawings"] --&gt; C["Composition: combine foreground, background, effects"]
-    C --&gt; P["Pencil test"]
-    P --&gt; B["In-betweening"]
-    B --&gt; L["Changing colours (CLUT)"]</code></pre>
+<p><img alt="Stages of computer animation" class="unit-diagram" src="../../assets/diagrams/unit-04/28-animation-stages.svg" /></p>
 <ol>
 <li><strong>Input process</strong>: drawings must be <strong>digitized</strong> (optical scanning, data tablet or drawing program) and <strong>filtered</strong> to clean up glitches.</li>
 <li><strong>Composition stage</strong>: separate elements (foreground characters, background scenery, special effects) are <strong>combined into the final frames</strong>.</li>
@@ -6381,6 +6379,8 @@
 <li><strong>Changing colours</strong>: using the <abbr title="Colour Look-Up Table">CLUT</abbr>.</li>
 </ol>
 <h2 id="in-betweening-and-interpolation">In-betweening and interpolation<a class="headerlink" href="#in-betweening-and-interpolation" title="Permanent link">&para;</a></h2>
+<p><img alt="In-betweening with linear interpolation (lerp)" class="unit-diagram" src="../../assets/diagrams/unit-04/29-in-betweening.svg" /></p>
+<p><img alt="Why splines are used: a ball thrown with three key frames" class="unit-diagram" src="../../assets/diagrams/unit-04/30-lerp-vs-spline.svg" /></p>
 <ul>
 <li>Computer in-betweening uses <strong>interpolation (lerping, linear interpolation)</strong>: given start and end positions, intermediate positions are computed on a straight line.</li>
 <li>Lerp is the easiest method but gives <strong>unrealistic motion</strong>. Example: a ball thrown in the air with only <strong>three key frames</strong> would move in straight segments instead of an arc.</li>
@@ -6392,6 +6392,7 @@
 <p>The lerp formula is standard. Example: start x = 0, end x = 100, 5 in-betweens means t = 1/6, 2/6, …: x ≈ 16.7, 33.3, 50, 66.7, 83.3.</p>
 </div>
 <h2 id="changing-colours-with-a-clut">Changing colours with a <abbr title="Colour Look-Up Table">CLUT</abbr><a class="headerlink" href="#changing-colours-with-a-clut" title="Permanent link">&para;</a></h2>
+<p><img alt="Animation by changing colours (CLUT colour cycling)" class="unit-diagram" src="../../assets/diagrams/unit-04/31-clut-colour-cycling.svg" /></p>
 <ul>
 <li>Colours are changed by <strong>manipulating the colour look-up table in the frame buffer</strong>. The simplest method is to <strong>cycle the colours</strong> in the table, changing the colour of various parts of the image.</li>
 <li><strong><abbr title="Colour Look-Up Table">CLUT</abbr> animation is faster</strong> than sending a whole new pixmap to the frame buffer for every frame.</li>

@@ -6381,32 +6381,32 @@
 
 
 <h1 id="computer-video-format">Computer Video Format<a class="headerlink" href="#computer-video-format" title="Permanent link">&para;</a></h1>
-<p class="page-meta"><span>Unit 4</span><span>Notes</span><span>2 min read</span></p>
+<p class="page-meta"><span>Unit 4</span><span>Notes</span><span>3 min read</span></p>
 <div class="track-slot" data-unit="4" data-page="computer-video-format"></div>
 
 <h2 id="standard-for-digitization-ccir-601">Standard for digitization: CCIR-601<a class="headerlink" href="#standard-for-digitization-ccir-601" title="Permanent link">&para;</a></h2>
+<p><img alt="What a video digitizer decides: resolution, quantization, frame rate" class="unit-diagram" src="../../assets/diagrams/unit-04/20-video-digitizer.svg" /></p>
 <p>The <strong>ITU-R</strong> (International Telecommunications Union – Radiocommunications Branch) defined <strong>Recommendation CCIR-601</strong> to standardise digitization of video pictures. Variants exist for <strong>TV broadcasting, video telephony and videoconferencing</strong>.</p>
 <p>Video digitizers differ in <strong>image resolution, quantization and frame rate</strong>. Example: SGI <strong>VINO</strong> digitizer for <abbr title="National Television System Committee">NTSC</abbr>: <strong>640 × 480, 8 bits/pixel, 4 frames/second</strong>.</p>
 <h2 id="raster-display-architecture">Raster display architecture<a class="headerlink" href="#raster-display-architecture" title="Permanent link">&para;</a></h2>
+<p><img alt="Raster display architecture" class="unit-diagram" src="../../assets/diagrams/unit-04/21-raster-architecture.svg" /></p>
 <p>The output of digitized video depends on the input and output devices; the most common display is the <strong>raster display</strong>.</p>
-<pre class="mermaid"><code>flowchart LR
-    G["Graphics program"] --&gt; D["Display controller"]
-    D --&gt; R["Refresh buffer (frame buffer)"]
-    R --&gt; V["Video controller"]
-    V --&gt; M["Monitor"]</code></pre>
 <ul>
 <li>The <strong>graphics program</strong> creates the high-level image interactively. The <strong>display controller</strong> interprets display commands and writes <strong>pixel values into the refresh buffer</strong>.</li>
 <li>The <strong>video controller</strong> is hardware that reads the pixel values <strong>in time-synchronism with the scanning</strong> and converts them into <strong>red, green and blue analog signals</strong> for the display. It can also access memory.</li>
 </ul>
 <h2 id="colour-look-up-table-clut">Colour look-up table (<abbr title="Colour Look-Up Table">CLUT</abbr>)<a class="headerlink" href="#colour-look-up-table-clut" title="Permanent link">&para;</a></h2>
+<p><img alt="Colour look-up table (CLUT)" class="unit-diagram" src="../../assets/diagrams/unit-04/22-clut.svg" /></p>
 <p>A range of colour values is stored in a table; each <strong>pixel value is an address</strong> into the table, which holds the corresponding <strong>three colour values</strong>. This is the <strong>colour look-up table</strong>. It saves frame-buffer memory and allows colour changes by editing the table (see <a href="../animation-basics/">Animation Basics</a>).</p>
 <h2 id="video-controller-standards">Video controller standards<a class="headerlink" href="#video-controller-standards" title="Permanent link">&para;</a></h2>
+<p><img alt="PC video controller standards, drawn to scale" class="unit-diagram" src="../../assets/diagrams/unit-04/23-display-standards.svg" /></p>
 <p>CGA (Color Graphics Adapter) · EGA (Enhanced Graphics Adapter) · VGA (Video Graphics Array) · 8514/A display adapter mode · XGA (Extended Graphics Array) · Super VGA (SVGA).</p>
 <div class="admonition info">
 <p class="admonition-title">Extra</p>
 <p>The resolution table of these standards is often shown only as a picture. Commonly quoted: CGA 320 × 200 (4 colours), EGA 640 × 350 (16), VGA 640 × 480 (16) or 320 × 200 (256), SVGA 800 × 600 and above. Check against your textbook before quoting.</p>
 </div>
 <h2 id="video-file-formats">Video file formats<a class="headerlink" href="#video-file-formats" title="Permanent link">&para;</a></h2>
+<p><img alt="Video file = container + codecs" class="unit-diagram" src="../../assets/diagrams/unit-04/24-container-codec.svg" /></p>
 <p>Video formats use <strong>lossy compression</strong> to cut file size while keeping quality.</p>
 <table>
 <thead>
@@ -6451,6 +6451,7 @@
 </tbody>
 </table>
 <h2 id="raw-video-size">Raw video size<a class="headerlink" href="#raw-video-size" title="Permanent link">&para;</a></h2>
+<p><img alt="Raw (uncompressed) video size" class="unit-diagram" src="../../assets/diagrams/unit-04/25-raw-video-size.svg" /></p>
 <div class="arithmatex">\[\text{Frame size} = \text{width} \times \text{height} \times \text{bits per pixel}$$
 $$\text{Data rate} = \text{frame size} \times \text{frame rate}\]</div>
 <div class="admonition example">

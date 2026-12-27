@@ -6331,6 +6331,7 @@
 <div class="track-slot" data-unit="4" data-page="animation-display-and-transmission"></div>
 
 <h2 id="display-of-animation">Display of animation<a class="headerlink" href="#display-of-animation" title="Permanent link">&para;</a></h2>
+<p><img alt="Displaying animation: scan conversion into the frame buffer" class="unit-diagram" src="../../assets/diagrams/unit-04/37-scan-conversion.svg" /></p>
 <ul>
 <li>Animated objects (lines, polygons, …) must be <strong>scan-converted into a pixmap in the frame buffer</strong>. To show a rotating object, successive views from slightly different positions are scan-converted one after another.</li>
 <li>A raster screen sweeps <strong>one row at a time, top to bottom</strong>; the <strong>refresh buffer</strong> holds the intensity values for the next picture.</li>
@@ -6338,15 +6339,14 @@
 <li>Erasing and redrawing within that time is impossible with a <strong>single</strong> buffer; it gives a distracting effect.</li>
 </ul>
 <h3 id="double-buffering">Double buffering<a class="headerlink" href="#double-buffering" title="Permanent link">&para;</a></h3>
+<p><img alt="Double buffering" class="unit-diagram" src="../../assets/diagrams/unit-04/38-double-buffering.svg" /></p>
 <ul>
 <li>Solution: <strong>two buffers</strong> (the two halves of the pixmap: <strong>image0</strong> and <strong>image1</strong>). One is <strong>displayed</strong> while the next frame is <strong>built in the other</strong>; then they swap.</li>
 <li>Increases throughput and gives more realistic animation.</li>
 </ul>
-<pre class="mermaid"><code>flowchart LR
-    A["Frame n displayed from image0"] --&gt; B["Meanwhile frame n+1 drawn into image1"]
-    B --&gt; C["Swap roles"]
-    C --&gt; A</code></pre>
 <h2 id="transmission-of-animation">Transmission of animation<a class="headerlink" href="#transmission-of-animation" title="Permanent link">&para;</a></h2>
+<p><img alt="Transmitting animation: symbolic versus pixmap" class="unit-diagram" src="../../assets/diagrams/unit-04/39-symbolic-vs-pixmap.svg" /></p>
+<p><img alt="Bitmap versus pixmap" class="unit-diagram" src="../../assets/diagrams/unit-04/40-bitmap-pixmap.svg" /></p>
 <p>Two approaches:</p>
 <table>
 <thead>
